@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Değerler Eğitimi</title>
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="icon" href="simge.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<style>
+:root{color-scheme:light;--krem:#FDF6E9;--krem-koyu:#F3E6CE;--mavi-koyu:#1F6F94;--yesil:#5A9E4B;--yesil-koyu:#3D7733;--altin:#C49628;--toprak:#8A5A34;--metin:#3A2E20;--kart:#FFFDF7;--golge:0 4px 14px rgba(58,46,32,.18)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--krem);color:var(--metin);font:17px/1.45 "Trebuchet MS","Segoe UI",Tahoma,Verdana,Arial,sans-serif;overflow-x:clip}
+header{display:flex;justify-content:center;padding:clamp(28px,5vw,64px) 16px;background:url("resim/menubg.svg") center/cover no-repeat}
+.baslik{background:rgba(253,246,233,.95);border-radius:24px;padding:clamp(18px,3vw,32px) clamp(24px,5vw,56px);box-shadow:0 10px 30px rgba(0,0,0,.18);text-align:center;max-width:760px}
+.lamba{width:44px;height:44px;margin:0 auto 14px;border-radius:50%;background:radial-gradient(circle,#FFF6D6 0%,#F6C445 60%,#E0A21E 100%);box-shadow:0 0 26px rgba(246,196,69,.9)}
+h1{margin:0;font-size:clamp(32px,4.4vw,52px);line-height:1.05;color:var(--mavi-koyu);text-wrap:balance}
+.alt{margin:10px 0 0;font-size:clamp(17px,1.8vw,22px);color:var(--toprak)}
+main{max-width:1500px;margin:0 auto;padding:clamp(12px,2vw,28px) max(4vw,16px) 40px}
+h2{font-size:clamp(22px,2.4vw,30px);color:var(--mavi-koyu);margin:24px 0 4px}
+.aciklama{margin:0 0 16px;color:var(--toprak)}
+.izgara{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(14px,1.6vw,24px)}
+@media(max-width:1000px){.izgara{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.izgara{grid-template-columns:minmax(0,1fr)}}
+.kart{position:relative;display:flex;flex-direction:column;background:var(--kart);border-radius:18px;box-shadow:var(--golge);overflow:hidden;transition:transform .15s ease,box-shadow .15s ease}
+.kart.hazir:hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(58,46,32,.24)}
+.kart a{text-decoration:none}
+.kart a:focus-visible,#geribildirim:focus-visible{outline:4px solid var(--mavi-koyu);outline-offset:3px}
+.kart img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:var(--krem-koyu)}
+.yazi{flex:1;display:flex;flex-direction:column;gap:4px;padding:12px 16px 16px}
+.ad{font-size:20px;font-weight:bold;line-height:1.2;color:var(--mavi-koyu)}
+.konu{font-size:15px;color:var(--toprak)}
+.durum{margin-top:auto;padding-top:10px;display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px}
+.git{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:12px;background:var(--yesil);border:2px solid var(--yesil-koyu);color:#fff;font-weight:bold;white-space:nowrap}
+.bekliyor img{filter:saturate(.35) opacity(.7)}
+.bekliyor .git{background:var(--krem-koyu);border:2px dashed var(--toprak);color:var(--toprak);font-weight:normal}
+.no{position:absolute;z-index:1;top:10px;left:10px;width:40px;height:40px;border-radius:50%;background:var(--altin);color:#fff;display:flex;align-items:center;justify-content:center;font-size:19px;font-weight:bold;box-shadow:0 2px 6px rgba(0,0,0,.25)}
+footer{text-align:center;color:var(--toprak);font-size:15px;padding:0 16px 96px}
+#geribildirim{position:fixed;right:16px;bottom:16px;z-index:5;display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;background:var(--mavi-koyu);color:#fff;font-weight:bold;text-decoration:none;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+@media (prefers-reduced-motion: reduce){*{transition:none !important}}
+</style>
+</head>
+<body>
+<header>
+  <div class="baslik">
+    <div class="lamba"></div>
+    <h1>Değerler Eğitimi</h1>
+    <p class="alt">MEB – AHİ işbirliği</p>
+  </div>
+</header>
+<main>
+  <section>
+    <h2>Misallerle Dersler</h2>
+    <p class="aciklama">Sekiz derslik dizi; her ders 40 dakika.</p>
+    <div class="izgara" id="dizi"></div>
+  </section>
+  <section>
+    <h2>Temsillerle Dersler</h2>
+    <p class="aciklama">Her biri bir temsil üzerine kurulu; her ders 40 dakika.</p>
+    <div class="izgara" id="temsil"></div>
+  </section>
+</main>
+<footer>Akıllı tahtada ders açılınca “Tam Ekran” düğmesine basın. Derslere dönmek için tarayıcının geri tuşunu kullanın.</footer>
+<a id="geribildirim" href="https://forms.gle/k33VZTtD6bof1jLc8" target="_blank" rel="noopener">Geri bildirim</a>
+<script>
+const DERSLER = [
+  {id:"1-altin", no:1, ad:"Su mu, Altın mı?", konu:"Bedava Sandığımız Hazineler"},
+  {id:"2-lokma", no:2, ad:"Bir Lokmada Neler Var?", konu:"Farkına Varmadığımız Nimetler"},
+  {id:"3-goz", no:3, ad:"Nasıl Görüyorum?", konu:"Gözüm, Kirpiğim, Tüylerim"},
+  {id:"4-hava", no:4, ad:"Bir Hava, Bin İş", konu:"Rüzgâr, Nefes, Ses, Çiçek"},
+  {id:"5-yagmur", no:5, ad:"Yağsın mı, Dursun mu?", konu:"Gökten İnen Su"},
+  {id:"6-yardimlasma", no:6, ad:"Mücadele mi, Yardımlaşma mı?", konu:"Solucan, Kartal, Balık, Yılan, Kavak"},
+  {id:"7-hayvanlar", no:7, ad:"Bize Hizmet Edenler", konu:"Hizmetimizdeki Hayvanlar"},
+  {id:"8-duyular", no:8, ad:"Gözüm Kapalıyken", konu:"Duyularım"},
+  {id:"saadet-imanda", ad:"Saadet İmandadır", konu:"İki Yolcu ve İki Kardeş"},
+  {id:"her-hayrin-basi", ad:"Her Hayrın Başı", konu:"Tükenmez Kuvvet, Bitmez Bereket"},
+  {id:"insanin-kiymeti", ad:"İnsanın Kıymeti", konu:"Antika Bir Sanat Eseri"},
+  {id:"imanin-nuru", ad:"İman Bir Nurdur", konu:"Cep Feneri ve Büyük Lamba"}
+];
+{
+  const kac = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+  const kart = d => {
+    const url = "dersler/" + encodeURIComponent(d.id);
+    const resim = `<img src="resim/${encodeURIComponent(d.id)}.jpg" alt="${kac(d.ad)}" loading="lazy">`;
+    return `<div class="kart hazir">`
+      + (d.no ? `<span class="no">${kac(d.no)}</span>` : "")
+      + `<a href="${url}" tabindex="-1">${resim}</a>`
+      + `<div class="yazi"><div class="ad">${kac(d.ad)}</div><div class="konu">${kac(d.konu)}</div>`
+      + `<div class="durum"><a class="git" href="${url}">Derse gir ▶</a></div></div></div>`;
+  };
+  document.getElementById("dizi").innerHTML = DERSLER.filter(d => d.no).map(kart).join("");
+  document.getElementById("temsil").innerHTML = DERSLER.filter(d => !d.no).map(kart).join("");
+}
+</script>
+</body>
+</html>
