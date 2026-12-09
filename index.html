@@ -50,26 +50,26 @@ footer{text-align:center;color:var(--toprak);font-size:15px;padding:0 16px 96px}
 <main>
   <section>
     <h2>İlkokul Dersleri</h2>
-    <p class="aciklama">Sırayla işlenen dizi; her ders 40 dakika.</p>
+    <p class="aciklama">Bir yudum sudan yıldızlı göğe, her gün önümüzden geçen nimetleri yeniden görmeyi öğreten dersler.</p>
     <div class="izgara" id="dizi"></div>
   </section>
   <section>
     <h2>Hikâyeli Dersler</h2>
-    <p class="aciklama">Her biri bir hikâye üzerine kurulu; her ders 40 dakika.</p>
+    <p class="aciklama">İki yolcu, bir hediye, bir antika, bir fener: her hikâye büyük bir hakikati çocuğun anlayacağı bir misalle açar.</p>
     <div class="izgara" id="temsil"></div>
   </section>
 </main>
-<footer>Akıllı tahtada ders açılınca “Tam Ekran” düğmesine basın. Derslere dönmek için tarayıcının geri tuşunu kullanın.</footer>
+<footer>Her ders bir ders saatine (40 dakika) göre hazırlandı. Akıllı tahtada ders açılınca “Tam Ekran” düğmesine basın. Derslere dönmek için tarayıcının geri tuşunu kullanın.</footer>
 <a id="geribildirim" href="https://forms.gle/k33VZTtD6bof1jLc8" target="_blank" rel="noopener">Geri bildirim</a>
 <script>
 const DERSLER = [
   {id:"1-altin", no:1, ad:"Su mu, Altın mı?", konu:"Bedava Sandığımız Hazineler"},
-  {id:"2-lokma", no:2, ad:"Bir Lokmada Neler Var?", konu:"Farkına Varmadığımız Nimetler"},
-  {id:"3-goz", no:3, ad:"Nasıl Görüyorum?", konu:"Gözüm, Kirpiğim, Tüylerim"},
-  {id:"4-hava", no:4, ad:"Bir Hava, Bin İş", konu:"Rüzgâr, Nefes, Ses, Çiçek"},
-  {id:"5-yagmur", no:5, ad:"Yağsın mı, Dursun mu?", konu:"Gökten İnen Su"},
-  {id:"6-yardimlasma", no:6, ad:"Mücadele mi, Yardımlaşma mı?", konu:"Solucan, Kartal, Balık, Yılan, Kavak"},
-  {id:"7-hayvanlar", no:7, ad:"Bize Hizmet Edenler", konu:"Hizmetimizdeki Hayvanlar"},
+  {id:"2-lokma", no:2, ad:"Bir Lokmada Neler Var?", konu:"Farkına Varmadığımız Nimetler", hazirlaniyor:true},
+  {id:"3-goz", no:3, ad:"Nasıl Görüyorum?", konu:"Gözüm, Kirpiğim, Tüylerim", hazirlaniyor:true},
+  {id:"4-hava", no:4, ad:"Bir Hava, Bin İş", konu:"Rüzgâr, Nefes, Ses, Çiçek", hazirlaniyor:true},
+  {id:"5-yagmur", no:5, ad:"Yağsın mı, Dursun mu?", konu:"Gökten İnen Su", hazirlaniyor:true},
+  {id:"6-yardimlasma", no:6, ad:"Mücadele mi, Yardımlaşma mı?", konu:"Solucan, Kartal, Balık, Yılan, Kavak", hazirlaniyor:true},
+  {id:"7-hayvanlar", no:7, ad:"Bize Hizmet Edenler", konu:"Hizmetimizdeki Hayvanlar", hazirlaniyor:true},
   {id:"8-duyular", no:8, ad:"Gözüm Kapalıyken", konu:"Duyularım"},
   {id:"9-fabrikalar", no:9, ad:"İçimdeki Fabrikalar", konu:"Kalbim, Akciğerim, Karaciğerim, Böbreğim", resim:"9-fabrikalar.svg", hazirlaniyor:true},
   {id:"10-saray", no:10, ad:"Kâinat Bir Saraydır", konu:"Lambası, Tavanı, Döşemesi, Sakini", resim:"10-saray.svg", hazirlaniyor:true},
