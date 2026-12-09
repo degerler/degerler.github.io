@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900">
+<defs>
+<linearGradient id="gok" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#172E62"/><stop offset=".35" stop-color="#2C568F"/><stop offset=".58" stop-color="#6F93BF"/><stop offset=".68" stop-color="#F2CB92"/><stop offset="1" stop-color="#F2CB92"/></linearGradient>
+<linearGradient id="cayir" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8CC868"/><stop offset="1" stop-color="#5E9E45"/></linearGradient>
+<linearGradient id="tas" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#EBCF97"/><stop offset=".5" stop-color="#F6E3B8"/><stop offset="1" stop-color="#EBCF97"/></linearGradient>
+<linearGradient id="sutun" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#E6CB95"/><stop offset=".4" stop-color="#FBF0D4"/><stop offset="1" stop-color="#DDBD82"/></linearGradient>
+<radialGradient id="isik"><stop offset="0" stop-color="#FFE08A" stop-opacity=".95"/><stop offset="1" stop-color="#FFE08A" stop-opacity="0"/></radialGradient>
+<radialGradient id="ay"><stop offset="0" stop-color="#FFF6D8" stop-opacity=".6"/><stop offset="1" stop-color="#FFF6D8" stop-opacity="0"/></radialGradient>
+<path id="yildiz" d="M0 -12Q2 -2 12 0 2 2 0 12-2 2-12 0-2-2 0-12Z" fill="#FFF3C4"/>
+<g id="cicek">
+<path d="M0 8V36" stroke="#3D7733" stroke-width="4"/>
+<g fill="currentColor"><circle cy="-9" r="7.5"/><circle cx="8.6" cy="-2.8" r="7.5"/><circle cx="5.3" cy="7.3" r="7.5"/><circle cx="-5.3" cy="7.3" r="7.5"/><circle cx="-8.6" cy="-2.8" r="7.5"/></g>
+<circle r="5.5" fill="#F7C93E" stroke="#C49628" stroke-width="1.5"/>
+</g>
+<g id="sutunlar">
+<rect x="-45" y="360" width="90" height="440" fill="url(#sutun)" stroke="#4A3320" stroke-width="6"/>
+<path d="M-22 372V788M0 372V788M22 372V788" stroke="#D9BC84" stroke-width="5"/>
+<rect x="-65" y="322" width="130" height="40" rx="8" fill="#E9C56A" stroke="#4A3320" stroke-width="6"/>
+<rect x="-76" y="304" width="152" height="22" rx="6" fill="#F3D88A" stroke="#4A3320" stroke-width="6"/>
+<circle cx="-52" cy="344" r="11" fill="#F3D88A" stroke="#4A3320" stroke-width="5"/>
+<circle cx="52" cy="344" r="11" fill="#F3D88A" stroke="#4A3320" stroke-width="5"/>
+<rect x="-62" y="796" width="124" height="22" rx="6" fill="#E9C56A" stroke="#4A3320" stroke-width="6"/>
+<rect x="-72" y="814" width="144" height="24" rx="6" fill="#F3D88A" stroke="#4A3320" stroke-width="6"/>
+</g>
+<g id="gul">
+<circle r="26" fill="#E7B949" stroke="#4A3320" stroke-width="5"/>
+<circle r="15" fill="#F6DC8C" stroke="#C49628" stroke-width="4"/>
+<circle r="5" fill="#C49628"/>
+</g>
+</defs>
+<rect width="1600" height="900" fill="url(#gok)"/>
+<g>
+<use href="#yildiz" x="260" y="380"/><use href="#yildiz" transform="translate(320 260) scale(1.1)"/><use href="#yildiz" transform="translate(410 170) scale(.8)"/>
+<use href="#yildiz" transform="translate(470 430) scale(.6)"/><use href="#yildiz" transform="translate(700 140) scale(1.2)"/><use href="#yildiz" transform="translate(770 250) scale(.7)"/>
+<use href="#yildiz" transform="translate(850 175) scale(.9)"/><use href="#yildiz" transform="translate(900 360) scale(.9)"/><use href="#yildiz" transform="translate(940 120) scale(.6)"/>
+<use href="#yildiz" transform="translate(690 430) scale(.7)"/><use href="#yildiz" transform="translate(1190 170) scale(1.1)"/><use href="#yildiz" transform="translate(1240 310) scale(.7)"/>
+<use href="#yildiz" transform="translate(1310 420) scale(.9)"/><use href="#yildiz" transform="translate(1350 240) scale(.6)"/><use href="#yildiz" transform="translate(1160 440) scale(.6)"/>
+<use href="#yildiz" transform="translate(820 470) scale(.6)"/><use href="#yildiz" transform="translate(640 220) scale(.5)"/><use href="#yildiz" transform="translate(360 490) scale(.5)"/>
+<use href="#yildiz" transform="translate(990 460) scale(.7)"/><use href="#yildiz" transform="translate(1110 125) scale(.7)"/><use href="#yildiz" transform="translate(500 130) scale(.7)"/>
+</g>
+<g fill="#FFFFFF" opacity=".75">
+<circle cx="240" cy="300" r="3"/><circle cx="380" cy="350" r="2.5"/><circle cx="560" cy="160" r="2.5"/><circle cx="610" cy="470" r="2.5"/><circle cx="740" cy="330" r="3"/>
+<circle cx="880" cy="260" r="2.5"/><circle cx="960" cy="200" r="3"/><circle cx="1000" cy="380" r="2.5"/><circle cx="1120" cy="250" r="3"/><circle cx="1270" cy="210" r="2.5"/>
+<circle cx="1380" cy="350" r="3"/><circle cx="1220" cy="470" r="2.5"/><circle cx="430" cy="280" r="2.5"/><circle cx="800" cy="100" r="2.5"/><circle cx="1050" cy="150" r="2.5"/>
+</g>
+<path d="M150 610C300 545 420 565 560 592S820 545 1000 578 1300 548 1450 590V700H150Z" fill="#6E9C8C"/>
+<g stroke="#4A3320" stroke-width="4">
+<path d="M330 600V572M1215 592V566M1285 596V572" stroke="#6B4A2E" stroke-width="8"/>
+<circle cx="330" cy="556" r="24" fill="#4F8F45"/><circle cx="1215" cy="550" r="22" fill="#4F8F45"/><circle cx="1285" cy="556" r="18" fill="#5C9E4E"/>
+</g>
+<path d="M0 640C400 610 1100 625 1600 640V900H0Z" fill="url(#cayir)"/>
+<g>
+<use href="#cicek" color="#FFFFFF" transform="translate(290 680) scale(.5)"/><use href="#cicek" color="#E85D5D" transform="translate(380 700) scale(.55)"/>
+<use href="#cicek" color="#B07CD8" transform="translate(470 672) scale(.5)"/><use href="#cicek" color="#F59BC0" transform="translate(560 705) scale(.55)"/>
+<use href="#cicek" color="#FF9F43" transform="translate(650 678) scale(.5)"/><use href="#cicek" color="#FFFFFF" transform="translate(740 700) scale(.55)"/>
+<use href="#cicek" color="#E85D5D" transform="translate(830 672) scale(.5)"/><use href="#cicek" color="#B07CD8" transform="translate(920 702) scale(.55)"/>
+<use href="#cicek" color="#F59BC0" transform="translate(1010 676) scale(.5)"/><use href="#cicek" color="#FFFFFF" transform="translate(1100 704) scale(.55)"/>
+<use href="#cicek" color="#FF9F43" transform="translate(1190 680) scale(.5)"/><use href="#cicek" color="#E85D5D" transform="translate(1290 702) scale(.55)"/>
+<use href="#cicek" color="#B07CD8" transform="translate(320 745) scale(.75)"/><use href="#cicek" color="#FFFFFF" transform="translate(450 770) scale(.8)"/>
+<use href="#cicek" color="#FF9F43" transform="translate(600 750) scale(.75)"/><use href="#cicek" color="#E85D5D" transform="translate(720 775) scale(.8)"/>
+<use href="#cicek" color="#F59BC0" transform="translate(860 748) scale(.75)"/><use href="#cicek" color="#B07CD8" transform="translate(990 772) scale(.8)"/>
+<use href="#cicek" color="#FFFFFF" transform="translate(1130 748) scale(.75)"/><use href="#cicek" color="#FF9F43" transform="translate(1260 770) scale(.8)"/>
+</g>
+<path fill-rule="evenodd" d="M0 0H1600V900H0ZM170 900V330A630 270 0 0 1 1430 330V900Z" fill="url(#tas)"/>
+<path d="M170 900V330A630 270 0 0 1 1430 330V900" fill="none" stroke="#4A3320" stroke-width="8"/>
+<path d="M140 330A660 296 0 0 1 1460 330" fill="none" stroke="#C49628" stroke-width="12"/>
+<path d="M108 330A692 324 0 0 1 1492 330" fill="none" stroke="#C49628" stroke-width="10" stroke-dasharray="0 30" stroke-linecap="round"/>
+<use href="#gul" x="70" y="80"/><use href="#gul" x="1530" y="80"/>
+<use href="#gul" transform="translate(70 560) scale(.8)"/><use href="#gul" transform="translate(1530 560) scale(.8)"/>
+<path d="M768 28H832L820 92H780Z" fill="#E7B949" stroke="#4A3320" stroke-width="6" stroke-linejoin="round"/>
+<circle cx="560" cy="300" r="200" fill="url(#isik)"/>
+<path d="M560 80V222" stroke="#7A5A16" stroke-width="10" stroke-dasharray="12 6"/>
+<path d="M560 80V222" stroke="#E7B949" stroke-width="5" stroke-dasharray="12 6"/>
+<g transform="translate(560 300)">
+<circle r="90" fill="none" stroke="#FFD35C" stroke-width="24" pathLength="100" stroke-dasharray="3 5.333"/>
+<circle r="66" fill="#FFC93C" stroke="#E8962E" stroke-width="7"/>
+<circle r="48" fill="#FFDD6E"/>
+<path d="M-30 -18A36 36 0 0 1 -12 -36" fill="none" stroke="#FFF4C8" stroke-width="8" stroke-linecap="round"/>
+<path d="M-26 -62Q-26 -80 0 -82 26 -80 26 -62Z" fill="#E7B949" stroke="#4A3320" stroke-width="5" stroke-linejoin="round"/>
+</g>
+<circle cx="1040" cy="290" r="140" fill="url(#ay)"/>
+<path d="M1040 80V232" stroke="#7A5A16" stroke-width="10" stroke-dasharray="12 6"/>
+<path d="M1040 80V232" stroke="#E7B949" stroke-width="5" stroke-dasharray="12 6"/>
+<g transform="translate(1040 290)">
+<circle r="56" fill="#F6EED2" stroke="#C9B98A" stroke-width="6"/>
+<circle cx="-18" cy="-14" r="12" fill="#E6DAB2"/><circle cx="20" cy="16" r="9" fill="#E6DAB2"/><circle cx="8" cy="-28" r="6" fill="#E6DAB2"/><circle cx="-14" cy="26" r="7" fill="#E6DAB2"/>
+<path d="M-24 -50Q-24 -66 0 -68 24 -66 24 -50Z" fill="#E7B949" stroke="#4A3320" stroke-width="5" stroke-linejoin="round"/>
+</g>
+<use href="#sutunlar" x="170"/>
+<use href="#sutunlar" x="1430"/>
+<path d="M0 836C300 820 700 842 1000 828S1400 820 1600 836V900H0Z" fill="#6FAE4C"/>
+<g>
+<use href="#cicek" color="#E85D5D" transform="translate(40 852) scale(1.1)"/><use href="#cicek" color="#FFFFFF" transform="translate(270 845) scale(1)"/>
+<use href="#cicek" color="#B07CD8" transform="translate(520 856) scale(1.1)"/><use href="#cicek" color="#FF9F43" transform="translate(800 845) scale(1)"/>
+<use href="#cicek" color="#F59BC0" transform="translate(1080 855) scale(1.1)"/><use href="#cicek" color="#FFFFFF" transform="translate(1330 846) scale(1)"/>
+<use href="#cicek" color="#E85D5D" transform="translate(1560 852) scale(1.1)"/>
+</g>
+</svg>
