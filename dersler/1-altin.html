@@ -6,7 +6,7 @@
 <title>Su mu, Altın mı? — İlkokul</title>
 <style>
 /* ============================================================
-   BİR LOKMADA NELER VAR? — 3. SINIF
+   SU MU, ALTIN MI? — 3. SINIF
    Tek dosya. İnternet gerekmez. Vanilla HTML/CSS/JS.
    ============================================================ */
 
@@ -331,12 +331,12 @@ h2{font-size:calc(2.5*var(--u));margin:0;text-align:center;color:var(--mavi-koyu
         <img data-img="G01" alt="Şehir meydanında yan yana altın ırmağı ile su ırmağı, köprüdeki çocuk">
         <div class="imgfallback">Görsel bekleniyor: G01 — altın ırmağı ile su ırmağı</div>
         <button class="hotspot hidden" style="left:65%;top:10%;width:16%;height:24%" onclick="s2Bul(this,'agac')" aria-label="Ağaç"><span class="tag">Ağaç</span></button>
-        <button class="hotspot hidden" style="left:66%;top:40%;width:28%;height:33%" onclick="s2Bul(this,'testi')" aria-label="Testi dolduranlar"><span class="tag">Testi</span></button>
+        <button class="hotspot hidden" style="left:66%;top:40%;width:28%;height:33%" onclick="s2Bul(this,'testi')" aria-label="Su dolduranlar"><span class="tag">Su dolduranlar</span></button>
         <button class="hotspot hidden ust" style="left:56%;top:71%;width:10%;height:13%" onclick="s2Bul(this,'kus')" aria-label="Irmak kıyısındaki kuşlar"><span class="tag">Kuşlar</span></button>
-        <button class="hotspot hidden sag" style="left:2%;top:44%;width:15%;height:18%" onclick="s2Bul(this,'altin')" aria-label="Altın ırmağın kıyısı"><span class="tag">Altın ırmağın kıyısı</span></button>
+        <button class="hotspot hidden sag" style="left:2%;top:44%;width:15%;height:18%" onclick="s2Bul(this,'altin')" aria-label="Altın ırmağının kıyısı"><span class="tag">Altın ırmağının kıyısı</span></button>
       </div>
       <div class="yan">
-        <h2>Altın Irmağı mı, Su Irmağı mı?</h2>
+        <h2>Altın Irmağı mı,<br>Su Irmağı mı?</h2>
         <div id="s2a" style="text-align:center">
           <div class="lead">Şehrin ortasından bir ırmak çıksa: altın mı aksın, su mu?</div>
           <div class="row" style="margin-top:calc(.8*var(--u))">
@@ -345,11 +345,11 @@ h2{font-size:calc(2.5*var(--u));margin:0;text-align:center;color:var(--mavi-koyu
           </div>
         </div>
         <div class="hidden" id="s2b" style="text-align:center">
-          <div class="lead">Resimde dört şey bul: ırmak kıyısındaki kuşları, testi dolduranları, gölgeli ağacı ve altın ırmağın kıyısını.</div>
+          <div class="lead">Resimde dört şey bul: ırmak kıyısındaki kuşları, su dolduranları, gölgeli ağacı ve altın ırmağının kıyısını.</div>
           <div class="card hidden" id="s2text" style="margin-top:calc(.8*var(--u))"></div>
         </div>
         <div class="hidden" id="s2c" style="text-align:center">
-          <div class="card note"><b>Hatırla:</b> En çok susadığın günü. O an bir gram altın değil, bir bardak su isterdin.</div>
+          <div class="card note">En çok susadığın günü <b>hatırla</b>. O an bir gram altın değil, bir bardak su isterdin.</div>
           <div class="keyq" style="margin-top:calc(.8*var(--u))">Irmak; kuşun, ağacın, senin susadığını bilebilir mi?</div>
           <div class="row" style="margin-top:calc(.7*var(--u))">
             <button class="btn big" onclick="s2Answer(this,false)">Evet</button>
@@ -357,21 +357,21 @@ h2{font-size:calc(2.5*var(--u));margin:0;text-align:center;color:var(--mavi-koyu
           </div>
         </div>
         <div class="hidden" id="s2d" style="text-align:center">
-          <div class="card note">Irmak kimin susadığını bilmez. Ama su, ona muhtaç olan herkese ulaştırılıyor.</div>
+          <div class="card note">Irmak kimin susadığını bilmez. Ama su, ona ihtiyacı olan herkese ulaştırılıyor.</div>
           <div class="keyq" style="margin-top:calc(.8*var(--u))">Bu bize neyi gösteriyor?</div>
           <div class="card reveal" role="button" tabindex="0" onclick="gizli(this,'#s2son',0,'s2')" style="margin-top:calc(.8*var(--u))">
             <div class="answer">Susayanı bilen bir ilmi, herkese yetişen bir rahmeti gösterir.</div>
           </div>
           <div class="hidden" id="s2son" style="margin-top:calc(.8*var(--u))">
             <div class="lead">Suyunu içtin, karnın acıktı.</div>
-            <div class="row" style="margin-top:calc(.5*var(--u))"><button class="btn kelime" onclick="kelime('İlim','Her şeyi bilmek.')">İlim nedir?</button><button class="btn primary kopru" onclick="nextScreen()">Ekmek nereden gelecek? ▶</button></div>
+            <div class="row" style="margin-top:calc(.5*var(--u))"><button class="btn kelime" onclick="kelime('İlim','Her şeyi bilmek.')">İlim nedir?</button><button class="btn kelime" onclick="kelime('Rahmet','Şefkatle iyilik etmek, ihtiyacı olanı unutmamak.')">Rahmet nedir?</button><button class="btn primary kopru" onclick="nextScreen()">Ekmek nereden gelecek? ▶</button></div>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ================= EKRAN 3 — İNCİ Mİ YAĞSIN, YAĞMUR MU? ================= -->
+  <!-- ================= EKRAN 3 — ELMAS MI YAĞSIN, YAĞMUR MU? ================= -->
   <section class="screen" id="s3" data-yanlis="Bu, öbür tarlada. Resme bir daha bak.">
     <div class="ikili">
       <div class="sahne genis">
@@ -381,7 +381,7 @@ h2{font-size:calc(2.5*var(--u));margin:0;text-align:center;color:var(--mavi-koyu
         <div class="dropzone hidden" data-drop="yagmur" tabindex="0" aria-label="Yağmur yağan tarla" style="left:69%;top:54%;width:28%;height:32%"><span class="ad2">Yağmur yağan tarla</span></div>
       </div>
       <div class="yan">
-        <h2>Elmas mı Yağsın, Yağmur mu?</h2>
+        <h2>Elmas mı Yağsın,<br>Yağmur mu?</h2>
         <div id="s3a" style="text-align:center">
           <div class="lead">Gökten elmas mı yağsın, yağmur mu?</div>
           <div class="row" style="margin-top:calc(.8*var(--u))">
@@ -412,13 +412,13 @@ h2{font-size:calc(2.5*var(--u));margin:0;text-align:center;color:var(--mavi-koyu
           </div>
         </div>
         <div class="hidden" id="s3e" style="text-align:center">
-          <div class="card note">Seçim bize kalsaydı belki elmas isterdik, sonra aç kalırdık. Gökten, ekmeğimizi büyütecek yağmur gönderiliyor.</div>
+          <div class="card note">Seçim bize kalsaydı belki elmas isterdik, sonra aç kalırdık. Gökten, buğdayımızı büyütecek yağmur gönderiliyor.</div>
           <div class="keyq" style="margin-top:calc(.8*var(--u))">Bu bize neyi gösteriyor?</div>
           <div class="card reveal" role="button" tabindex="0" onclick="gizli(this,'#s3son',1,'s3')" style="margin-top:calc(.8*var(--u))">
-            <div class="answer">Neyin lazım olduğunu bizden iyi bilen bir hikmeti gösterir.</div>
+            <div class="answer">Bize lazım olanı tam yerinde gönderen bir hikmeti gösterir.</div>
           </div>
           <div class="hidden" id="s3son" style="margin-top:calc(.8*var(--u))">
-            <div class="row"><button class="btn kelime" onclick="kelime('Hikmet','Her şeyi yerli yerinde, faydalı yapmak.')">Hikmet nedir?</button><button class="btn primary kopru" onclick="nextScreen()">Sofraya tatlı bir şey? Dala bak! ▶</button></div>
+            <div class="row"><button class="btn kelime" onclick="kelime('Hikmet','Her şeyi yerli yerinde, faydalı yapmak.')">Hikmet nedir?</button><button class="btn primary kopru" onclick="nextScreen()">Sofraya tatlı bir meyve de gelse? ▶</button></div>
           </div>
         </div>
       </div>
@@ -435,7 +435,7 @@ h2{font-size:calc(2.5*var(--u));margin:0;text-align:center;color:var(--mavi-koyu
       <div class="yan">
         <h2>Altın mı, Portakal mı?</h2>
         <div id="s4a" style="text-align:center">
-          <div class="lead">Bahçende iki ağaç olsa: biri altın versin, öbürü portakal. Hangisini isterdin?</div>
+          <div class="lead">Bahçende iki ağaç olsa: birinin dalında altın, öbürünün dalında portakal. Hangisini isterdin?</div>
           <div class="row" style="margin-top:calc(.8*var(--u))">
             <button class="btn" onclick="s4Oy(0)">Altın ağacı</button>
             <button class="btn" onclick="s4Oy(1)">Portakal ağacı</button>
@@ -462,12 +462,12 @@ h2{font-size:calc(2.5*var(--u));margin:0;text-align:center;color:var(--mavi-koyu
           </div>
         </div>
         <div class="hidden" id="s4ok" style="text-align:center">
-          <div class="card note">Altınla kimse doymaz; ucuz diye bir nimet kıymetsiz olmaz. Peki bu portakal sana nasıl geldi?</div>
+          <div class="card note">Demek ucuz olan da kıymetli olabilir. Peki bu portakal sana nasıl geldi?</div>
           <div class="lead" style="margin-top:calc(.8*var(--u))">Kartlara sırayla dokun.</div>
           <div class="izgara k3" id="s4yol" style="margin-top:calc(.6*var(--u))">
             <div class="card acilir" role="button" tabindex="0" onclick="ac(this,'#s4yol .acilir',s4Yol)">
               <div class="ad">Manav</div>
-              <div class="acik">Pazarda sattı.</div>
+              <div class="acik">Dükkânında sattı.</div>
             </div>
             <div class="card acilir" role="button" tabindex="0" onclick="ac(this,'#s4yol .acilir',s4Yol)">
               <div class="ad">Bahçıvan</div>
@@ -493,7 +493,7 @@ h2{font-size:calc(2.5*var(--u));margin:0;text-align:center;color:var(--mavi-koyu
             <div class="answer">Cömert bir ikramı gösterir.</div>
           </div>
           <div class="hidden" id="s4son" style="margin-top:calc(.8*var(--u))">
-            <div class="row"><button class="btn primary kopru" onclick="nextScreen()">Tahminin doğru çıktı mı? ▶</button></div>
+            <div class="row"><button class="btn kelime" onclick="kelime('İkram','Gönülden güzel bir şey sunmak.')">İkram nedir?</button><button class="btn primary kopru" onclick="nextScreen()">Tahminin doğru çıktı mı? ▶</button></div>
           </div>
         </div>
       </div>
@@ -506,7 +506,7 @@ h2{font-size:calc(2.5*var(--u));margin:0;text-align:center;color:var(--mavi-koyu
     <div id="s5a">
       <div class="ust">
         <div class="card reveal" role="button" tabindex="0" onclick="s5Tahmin()">
-          <div class="keyq" style="font-size:calc(1.9*var(--u))">Açılıştaki soru: Hangisi daha kıymetli: pahalı olan mı, onsuz yaşayamadığın mı?</div>
+          <div class="keyq" style="font-size:calc(1.9*var(--u))">Açılıştaki soru: Hangisi daha kıymetli, pahalı olan mı, onsuz yaşayamadığın mı?</div>
           <div class="answer">
             <div class="keyq" style="font-size:calc(2.2*var(--u));color:var(--yesil-koyu)">Onsuz yaşayamadığım!</div>
             <div class="ipliste">
@@ -514,7 +514,7 @@ h2{font-size:calc(2.5*var(--u));margin:0;text-align:center;color:var(--mavi-koyu
               <div><b>Yağmur:</b> Elmasla tarla yeşermez.</div>
               <div><b>Meyve:</b> Altın karın doyurmaz.</div>
             </div>
-            <div style="margin-top:calc(.8*var(--u))">Pahalı olan her zaman daha kıymetli değildir. En çok muhtaç olduğumuz nimetler en bol ve en ucuz olanlardır; bol diye kıymetlerini unutmayalım.</div>
+            <div style="margin-top:calc(.8*var(--u))">Pahalı olan her zaman daha kıymetli değildir. En çok ihtiyaç duyduğumuz nimetler çoğu zaman en bol ve en ucuz olanlardır; bol diye kıymetlerini unutmayalım.</div>
             <div class="kaynak" id="s5tahmin"></div>
           </div>
         </div>
@@ -536,7 +536,7 @@ h2{font-size:calc(2.5*var(--u));margin:0;text-align:center;color:var(--mavi-koyu
         </div>
         <div class="card note" style="text-align:left">
           <b>Şükür dedektifi (bu hafta):</b> Her gün ucuz ya da bedava ama altından kıymetli bir nimet bul: bir bardak su, bir portakal, yağan yağmur… Onu sana kim verdi? Sen O'na ne dedin?<br>
-          <i>Misal: Okuldan susamış geldim, bir bardak su içtim; “Bu su altından kıymetli” deyip “Elhamdülillah” dedim.</i>
+          <i>Misal: Okuldan susamış geldim, bir bardak su içtim; “Bu su altından kıymetli” diye düşündüm, “Elhamdülillah” dedim.</i>
         </div>
       </div>
       <div class="row hidden" id="s5bit">
@@ -789,7 +789,7 @@ function s1Pahali(i){
   devam(()=>{ hide('#s1a'); show('#s1b'); });
 }
 function s1Yasa(btn, dogru){
-  if(!dogru){ rethink('Altını hiç olmayan nice insan yaşıyor; ama susuz kimse yaşayamaz.'); return; }
+  if(!dogru){ rethink('Hiç altını olmayan pek çok insan yaşıyor; ama susuz kimse yaşayamaz.'); return; }
   btn.classList.add('right'); showFeedback('Elbette! Susuz yaşanmaz.');
   devam(()=>{ hide('#s1b'); hide('#s1v'); show('#s1c'); });
 }
@@ -802,10 +802,10 @@ function s1Sec(btn){
 
 function s2Oy(i){
   $$('[onclick^="s2Oy("]').forEach((b,j)=>b.classList.toggle('right', j===i));
-  showFeedback(i===0 ? 'Bakalım altın ırmağının kıyısında neler var?' : 'Bakalım su ırmağının kıyısında neler var?', true);
+  showFeedback(i===0 ? 'Şimdi altın ırmağının kıyısına bakalım.' : 'Şimdi su ırmağının kıyısına bakalım.', true);
   devam(()=>{ hide('#s2a'); show('#s2b'); $$('#s2 .hotspot').forEach(h=>h.classList.remove('hidden')); });
 }
-const S2={kus:'Kuşlar ırmağın kıyısında, su başında.', testi:'Testiler suyla doluyor.', agac:'Ağaçlar, çiçekler su kıyısında yeşermiş.', altin:'Altın ırmağın kıyısı kupkuru toprak: ne çimen var ne kuş.'};
+const S2={kus:'Kuşlar ırmağın kıyısında, su başında.', testi:'Şişeler, kovalar suyla doluyor.', agac:'Ağaçlar, çiçekler su kıyısında yeşermiş.', altin:'Altın ırmağının kıyısı kupkuru toprak: ne çimen var ne kuş.'};
 function s2Bul(el, k){
   if(el.classList.contains('found')) return;
   el.classList.add('found'); beep('ok');
@@ -819,7 +819,7 @@ function s2Answer(btn, dogru){
 
 function s3Oy(i){
   $$('[onclick^="s3Oy("]').forEach((b,j)=>b.classList.toggle('right', j===i));
-  showFeedback(i===0 ? 'Bakalım elmas yağan tarlada neler olmuş?' : 'Bakalım yağmur yağan tarlada neler olmuş?', true);
+  showFeedback(i===0 ? 'Şimdi elmas yağan tarlaya bakalım.' : 'Şimdi yağmur yağan tarlaya bakalım.', true);
   devam(()=>{ hide('#s3a'); show('#s3b'); $$('#s3 .sahne .dropzone').forEach(z=>z.classList.remove('hidden')); });
 }
 function s3Done(){ devam(()=>{ hide('#s3b'); show('#s3c'); praise(); }); }
@@ -830,12 +830,12 @@ function s3Answer(btn, dogru){
 
 function s4Oy(i){
   $$('[onclick^="s4Oy("]').forEach((b,j)=>b.classList.toggle('right', j===i));
-  showFeedback(i===0 ? 'Bakalım altın portakal ne işe yarar?' : 'Bakalım portakal ne işe yarar?', true);
+  showFeedback(i===0 ? 'Şimdi altın portakala bakalım.' : 'Şimdi portakala bakalım.', true);
   devam(()=>{ hide('#s4a'); show('#s4b'); });
 }
 function s4Done(){ hide('#s4b'); show('#s4c'); }
 function s4Answer(btn, dogru){
-  if(!dogru){ rethink('Ucuz diye kıymetsiz olmaz; altın portakal seni doyurmaz.'); return; }
+  if(!dogru){ rethink('Bir daha düşün: Portakalı yiyince karnın doyar.'); return; }
   btn.classList.add('right'); praise(); devam(()=>{ hide('#s4c'); show('#s4ok'); });
 }
 function s4Yol(){ hide('#s4ok'); show('#s4d'); }
@@ -855,7 +855,7 @@ let s5Say=0;
 function s5Sec(btn){
   if(btn.classList.contains('right')) return;
   btn.classList.add('right','pop'); beep('ok'); s5Say++;
-  if(s5Say===2){ $('#s5hint').textContent='Güzel! Nimeti israf etmemek de şükürdür.'; giveStar('s5'); praise(); devam(()=>{ show('#s5bok'); show('#s5bit'); }); }
+  if(s5Say===2){ $('#s5hint').textContent='Güzel! Bunların hepsi şükürdür.'; giveStar('s5'); praise(); devam(()=>{ show('#s5bok'); show('#s5bit'); }); }
 }
 function s5Gizli(el){ if(el.classList.contains('open')) return; el.classList.add('open'); beep('ok'); }
 
