@@ -334,7 +334,7 @@ h2{font-size:calc(2.5*var(--u));margin:0;text-align:center;color:var(--mavi-koyu
       <div class="yan">
         <h2>Bir Saray Kuruluyor</h2>
         <div id="s2a" style="text-align:center">
-          <div class="lead">Bir padişah, misafirleri için kocaman bir saray yaptırdı.</div>
+          <div class="lead">Bir padişah, misafirleri için kocaman bir saray yaptı.</div>
           <div class="keyq" style="margin-top:calc(.6*var(--u))">Bu saraya misafir olsan ilk neye bakarsın?</div>
           <div class="row" style="margin-top:calc(.8*var(--u))">
             <button class="btn" onclick="s2Oy(0)">Lambalarına</button>
@@ -348,7 +348,7 @@ h2{font-size:calc(2.5*var(--u));margin:0;text-align:center;color:var(--mavi-koyu
           <div class="card bultext hidden" id="s2text" style="margin-top:calc(.8*var(--u))"></div>
         </div>
         <div class="hidden" id="s2c" style="text-align:center">
-          <div class="card note">Misafirler daha gelmeden her şey onlar için hazırlanmış. Padişah görünmüyor; ama sarayın her köşesi onu anlatıyor.</div>
+          <div class="card note">Misafirler daha gelmeden her şey onlar için hazırlanmış. Sarayın her köşesi, onu yapanı anlatıyor.</div>
           <div class="keyq" style="margin-top:calc(.8*var(--u))">Halı, misafirin ayağı üşümesin diye serilmeyi kendisi düşünebilir mi?</div>
           <div class="row" style="margin-top:calc(.7*var(--u))">
             <button class="btn big" onclick="s2Answer(this,false)">Evet</button>
@@ -356,13 +356,13 @@ h2{font-size:calc(2.5*var(--u));margin:0;text-align:center;color:var(--mavi-koyu
           </div>
         </div>
         <div class="hidden" id="s2d" style="text-align:center">
-          <div class="card note">Halı misafiri tanımaz; yine de tam misafirin basacağı yere serilmiş. Sofra açlığı bilmez; yine de misafir gelmeden kurulmuş.</div>
+          <div class="card note">Halı düşünemez. Tam misafirin basacağı yere serilmiş; sofra da misafir gelmeden kurulmuş.</div>
           <div class="keyq" style="margin-top:calc(.8*var(--u))">Bu bize neyi gösteriyor?</div>
           <div class="card reveal" role="button" tabindex="0" onclick="gizli(this,'#s2son',-1,'')" style="margin-top:calc(.8*var(--u))">
-            <div class="answer">Misafirine en güzelini sunan bir ikramı gösterir.</div>
+            <div class="answer">Misafirini eksiksiz ağırlayan bir ikramı gösterir.</div>
           </div>
           <div class="hidden" id="s2son" style="margin-top:calc(.8*var(--u))">
-            <div class="lead">Bu sarayın lambalarını birileri yakıyor. Bilmecedeki evin lambalarını ise biz yakmıyoruz.</div>
+            <div class="lead">Bu sarayın lambaları tek tek yakılmış. Bilmecedeki evin lambalarını ise biz yakmıyoruz.</div>
             <div class="row" style="margin-top:calc(.5*var(--u))"><button class="btn kelime" onclick="kelime('İkram','Karşılık beklemeden güzel şeyler vermek.')">İkram nedir?</button><button class="btn primary kopru" onclick="nextScreen()">Bizim yakmadığımız lambalar hangileri? ▶</button></div>
           </div>
         </div>
@@ -382,12 +382,12 @@ h2{font-size:calc(2.5*var(--u));margin:0;text-align:center;color:var(--mavi-koyu
           <button class="btn" onclick="gunGece(true)">Gece</button>
         </div>
         <button class="hotspot hidden gece-hs" style="left:66%;top:9%;width:14%;height:21%" onclick="s3Bul(this,'ay')" aria-label="Ay"><span class="tag">Ay</span></button>
-        <button class="hotspot hidden gece-hs" style="left:18%;top:5%;width:34%;height:24%" onclick="s3Bul(this,'yildiz')" aria-label="Yıldızlar"><span class="tag">Yıldızlar</span></button>
+        <button class="hotspot hidden gece-hs" style="left:4%;top:1%;width:62%;height:12%" onclick="s3Bul(this,'yildiz')" aria-label="Yıldızlar"><span class="tag">Yıldızlar</span></button>
       </div>
       <div class="yan">
         <h2>Güneş Lamba,<br>Ay ve Yıldızlar</h2>
         <div id="s3a" style="text-align:center">
-          <div class="keyq">Gündüz bütün şehri hangi lamba aydınlatır?</div>
+          <div class="keyq">Gündüz her yeri hangi lamba aydınlatır?</div>
           <div class="row" style="margin-top:calc(.8*var(--u))">
             <button class="btn" onclick="s3Lamba(this,'sokak')">Sokak lambaları</button>
             <button class="btn" onclick="s3Lamba(this,'gunes')">Güneş</button>
@@ -409,10 +409,10 @@ h2{font-size:calc(2.5*var(--u));margin:0;text-align:center;color:var(--mavi-koyu
           </div>
         </div>
         <div class="hidden" id="s3e" style="text-align:center">
-          <div class="card note">Güneş çok daha yakın olsaydı dünyamız kavrulur, çok daha uzak olsaydı donardı. Güneş ölçü bilmez; yine de dünyamız ondan tam lazım olan uzaklıkta tutuluyor.</div>
+          <div class="card note">Güneş çok daha yakın olsaydı dünyamız kavrulur, çok daha uzak olsaydı donardı. Güneş bunu bilemez. Dünyamız ondan tam lazım olan uzaklıkta tutuluyor.</div>
           <div class="keyq" style="margin-top:calc(.8*var(--u))">Bu bize neyi gösteriyor?</div>
           <div class="card reveal" role="button" tabindex="0" onclick="gizli(this,'#s3son',0,'s3')" style="margin-top:calc(.8*var(--u))">
-            <div class="answer">Lambayı ne fazla yakın ne fazla uzak koyan bir hikmeti gösterir.</div>
+            <div class="answer">Lambamızın sıcaklığını bize göre ayarlayan bir hikmeti gösterir.</div>
           </div>
           <div class="hidden" id="s3son" style="margin-top:calc(.8*var(--u))">
             <div class="lead">Lambalarımız gökte; hiçbir yere asılı değiller.</div>
@@ -441,14 +441,14 @@ h2{font-size:calc(2.5*var(--u));margin:0;text-align:center;color:var(--mavi-koyu
         </div>
         <div class="hidden" id="s4b" style="text-align:center">
           <div class="card note">Gökyüzü, sarayımızın yıldızlarla süslenmiş tavanı gibi. Altında tek direk yok. Ay da yıldızlar da düşmüyor, yollarında tutuluyor.</div>
-          <div class="keyq" style="margin-top:calc(.8*var(--u))">Ay, gökte durmayı kendisi bilebilir mi?</div>
+          <div class="keyq" style="margin-top:calc(.8*var(--u))">Ay'ın, gökte kendi kendine durmaya gücü yeter mi?</div>
           <div class="row" style="margin-top:calc(.7*var(--u))">
             <button class="btn big" onclick="s4Answer(this,false)">Evet</button>
             <button class="btn big" onclick="s4Answer(this,true)">Hayır</button>
           </div>
         </div>
         <div class="hidden" id="s4c" style="text-align:center">
-          <div class="card note">Ay'ı ne bir ip tutuyor ne kendisi tutunuyor. Dünyamızın etrafında, yolundan hiç çıkmadan döndürülüyor.</div>
+          <div class="card note">Ay'ın buna gücü yetmez; bir ipe de asılı değil. Dünyamızın etrafında, yolundan hiç çıkmadan döndürülüyor.</div>
           <div class="keyq" style="margin-top:calc(.8*var(--u))">Bu bize neyi gösteriyor?</div>
           <div class="card reveal" role="button" tabindex="0" onclick="gizli(this,'#s4son',1,'s4')" style="margin-top:calc(.8*var(--u))">
             <div class="answer">Koca gökyüzünü direksiz tutan bir kudreti gösterir.</div>
@@ -487,7 +487,7 @@ h2{font-size:calc(2.5*var(--u));margin:0;text-align:center;color:var(--mavi-koyu
           </div>
         </div>
         <div class="hidden" id="s5b" style="text-align:center">
-          <div class="keyq">Peki toprak nasıl?</div>
+          <div class="keyq">Toprak nasıl?</div>
           <div class="row" style="margin-top:calc(.8*var(--u))">
             <button class="btn" onclick="s5Kivam(this,'tas')">Taş gibi sert</button>
             <button class="btn" onclick="s5Kivam(this,'su')">Su gibi akıcı</button>
@@ -506,7 +506,7 @@ h2{font-size:calc(2.5*var(--u));margin:0;text-align:center;color:var(--mavi-koyu
           </div>
         </div>
         <div class="hidden" id="s5e" style="text-align:center">
-          <div class="card note">Toprak bizi tanımaz; yine de tam yürüyeceğimiz, ev kuracağımız, ekin ekeceğimiz kıvamda yaratılmış.</div>
+          <div class="card note">Toprak kıvamını seçemez. Tam yürüyeceğimiz, ev kuracağımız, ekin ekeceğimiz kıvamda yaratılmış.</div>
           <div class="keyq" style="margin-top:calc(.8*var(--u))">Bu bize neyi gösteriyor?</div>
           <div class="card reveal" role="button" tabindex="0" onclick="gizli(this,'#s5son',2,'s5')" style="margin-top:calc(.8*var(--u))">
             <div class="answer">Bizi beşikteki bebek gibi rahat ettiren bir şefkati gösterir.</div>
@@ -539,7 +539,7 @@ h2{font-size:calc(2.5*var(--u));margin:0;text-align:center;color:var(--mavi-koyu
           </div>
         </div>
         <div class="hidden" id="s6b" style="text-align:center">
-          <div class="card note">Güneş, ağaç, kedi… hepsi sarayda. Ama sarayın süslerine bakıp “Ne güzel yapılmış!” diyen, “Bunları kim hazırladı?” diye düşünen insandır. Böyle bir saray, onu görüp anlayacak bir sakin ister.</div>
+          <div class="card note">Güneş, ağaç, kedi… hepsi sarayda. Ama sarayın süslerine bakıp “Ne güzel yapılmış!” diyen, “Bunları kim hazırladı?” diye düşünen insandır. Böyle bir saray, onu görüp anlayacak bir sakin için hazırlanır.</div>
           <div class="keyq" style="margin-top:calc(.8*var(--u))">Güneşin ışığı, senin pencereni kendisi bulabilir mi?</div>
           <div class="row" style="margin-top:calc(.7*var(--u))">
             <button class="btn big" onclick="s6Answer(this,false)">Evet</button>
@@ -547,13 +547,13 @@ h2{font-size:calc(2.5*var(--u));margin:0;text-align:center;color:var(--mavi-koyu
           </div>
         </div>
         <div class="hidden" id="s6c" style="text-align:center">
-          <div class="card note">Güneş seni tanımaz; yine de ışığı her sabah senin pencerene de ulaştırılıyor. Yağmur senin bahçene, ekmek senin sofrana getiriliyor.</div>
+          <div class="card note">Işık yolunu kendisi bulamaz. Her sabah senin pencerene de ulaştırılıyor. Yağmur senin bahçene, ekmek senin sofrana getiriliyor.</div>
           <div class="keyq" style="margin-top:calc(.8*var(--u))">Bu bize neyi gösteriyor?</div>
           <div class="card reveal" role="button" tabindex="0" onclick="gizli(this,'#s6son',3,'s6')" style="margin-top:calc(.8*var(--u))">
             <div class="answer">Sarayın milyarlarca sakinini tek tek bilen bir ilmi gösterir.</div>
           </div>
           <div class="hidden" id="s6son" style="margin-top:calc(.8*var(--u))">
-            <div class="lead">Saray bizim için hazırlanmış. Biz de onun misafiriyiz.</div>
+            <div class="lead">Saray bizim için hazırlanmış. Biz de bu sarayın misafiriyiz.</div>
             <div class="row" style="margin-top:calc(.5*var(--u))"><button class="btn kelime" onclick="kelime('İlim','Her şeyi bilmek.')">İlim nedir?</button><button class="btn primary kopru" onclick="nextScreen()">Saray sakini nasıl davranır? ▶</button></div>
           </div>
         </div>
@@ -578,7 +578,7 @@ h2{font-size:calc(2.5*var(--u));margin:0;text-align:center;color:var(--mavi-koyu
         <div class="izgara k4" id="s7kart" style="margin-top:calc(.7*var(--u))">
           <div class="card acilir" role="button" tabindex="0" onclick="ac(this,'#s7kart .acilir',s7Done)">
             <div class="ad">Tanıyın</div>
-            <div class="acik">Bu sarayı yaptıran, kendini size tanıtmak istiyor. Onu tanıyın.</div>
+            <div class="acik">Bu sarayı yapan, kendini size tanıtmak istiyor. Onu tanıyın.</div>
           </div>
           <div class="card acilir" role="button" tabindex="0" onclick="ac(this,'#s7kart .acilir',s7Done)">
             <div class="ad">Beğenin</div>
@@ -622,20 +622,20 @@ h2{font-size:calc(2.5*var(--u));margin:0;text-align:center;color:var(--mavi-koyu
               <div><b>Döşeme:</b> Yer beşik gibi hazırlanmış.</div>
               <div><b>Sakin:</b> En mühim sakini insan.</div>
             </div>
-            <div style="margin-top:calc(.8*var(--u))">Bu sarayı ben kurmadım; lambasını ben yakmıyorum, sofrasını ben kurmuyorum. Hepsi benim için hazırlanmış. Sahibi görünmüyor; ama sarayın her köşesi onu tanıtıyor.</div>
+            <div style="margin-top:calc(.8*var(--u))">Bu sarayı ben kurmadım; lambasını ben yakmıyorum, sofrasını ben kurmuyorum. Hepsi benim için hazırlanmış. Sarayın her köşesi sahibini tanıtıyor.</div>
             <div class="kaynak" id="s8tahmin"></div>
           </div>
         </div>
       </div>
-      <div class="hidden" id="s8aok" style="text-align:center"><button class="btn primary kopru" onclick="s8Son()">Hangi misafir padişahın hoşuna gider? ▶</button></div>
+      <div class="hidden" id="s8aok" style="text-align:center"><button class="btn primary kopru" onclick="s8Son()">Sarayın sahibi hangi misafirden razı olur? ▶</button></div>
     </div>
     <div id="s8b" class="hidden">
-      <div class="lead" id="s8hint">Kartları ikiye ayır.</div>
+      <div class="lead" id="s8hint">Sarayın sahibi hangisinden razı olur? Kartları ikiye ayır.</div>
       <div class="tray" id="s8tray">
-        <div class="dragcard" data-drag="olur" data-yanlis="Bir daha düşün: Rehberi dinleyen, padişahın ne istediğini öğrenir.">Rehberin sözünü dinler.</div>
+        <div class="dragcard" data-drag="olur" data-yanlis="Bir daha düşün: Rehberi dinleyen, sarayın sahibinin ne istediğini öğrenir.">Rehberin sözünü dinler.</div>
         <div class="dragcard" data-drag="olmaz" data-yanlis="Bir daha düşün: Saray yalnız yemek için kurulmadı; süslerine bakılsın diye de yapıldı.">Yer, içer, sarayın süslerine hiç bakmaz.</div>
         <div class="dragcard" data-drag="olur" data-yanlis="Bir daha düşün: Süsler, beğenilsin diye yapıldı.">Yıldızlara bakıp “Ne güzel yapılmış!” der.</div>
-        <div class="dragcard" data-drag="olmaz" data-yanlis="Bir daha düşün: Rehberi dinlemeyen, padişahın ne istediğini öğrenemez.">Rehber konuşurken kulaklarını tıkar.</div>
+        <div class="dragcard" data-drag="olmaz" data-yanlis="Bir daha düşün: Rehberi dinlemeyen, sarayın sahibinin ne istediğini öğrenemez.">Rehber konuşurken kulaklarını tıkar.</div>
         <div class="dragcard" data-drag="olur" data-yanlis="Bir daha düşün: Teşekkür etmek, rehberin sözlerinden biriydi.">Sofradan kalkınca “Elhamdülillah” der.</div>
         <div class="dragcard" data-drag="olmaz" data-yanlis="Bir daha düşün: Sarayda öteki misafirler de var; onları rahatsız etmek yakışmaz.">Bağırıp çağırır, öteki misafirleri rahatsız eder.</div>
       </div>
@@ -892,7 +892,7 @@ function s2Oy(i){
 const S2={lamba:'Her köşede lambalar yanıyor; misafir karanlıkta kalmasın diye.', tavan:'Tavan süslerle bezenmiş; misafir başını kaldırınca güzel bir şey görsün diye.', hali:'Yerlere yumuşak halılar serilmiş; misafirin ayağı üşümesin diye.', sofra:'Sofralar kurulmuş, türlü türlü yemek konmuş; misafir aç kalmasın diye.'};
 function s2Bul(el, k){ bul(el,'#s2',S2[k],'#s2text',()=>{ hide('#s2b'); show('#s2c'); praise(); }); }
 function s2Answer(btn, dogru){
-  if(!dogru){ rethink('Bir daha düşün: Halının ne aklı var ne gözü.'); return; }
+  if(!dogru){ rethink('Bir daha düşün: Halı misafiri göremez.'); return; }
   btn.classList.add('right'); praise(); devam(()=>{ hide('#s2c'); show('#s2d'); });
 }
 
@@ -909,7 +909,7 @@ function gunGece(gece){
   beep('ok');
   if(gece && !$('#s3b').classList.contains('hidden')){ hide('#s3b'); show('#s3c'); $$('#s3 .hotspot').forEach(h=>h.classList.remove('hidden')); }
 }
-const S3={ay:'Ay bir gece lambası gibi; ışığını güneşten alır, gecemize yansıtır.', yildiz:'Yıldızlar sarayın mumları gibi. Her biri çok uzakta yanan bir güneştir.'};
+const S3={ay:'Ay bir gece lambası gibi; güneşin ışığı ondan gecemize yansıtılır.', yildiz:'Yıldızlar sarayın mumları gibi. Her biri çok uzakta yanan bir güneştir.'};
 function s3Bul(el, k){ bul(el,'#s3',S3[k],'#s3text',()=>{ hide('#s3c'); gunGece(false); show('#s3d'); praise(); }); }
 function s3Answer(btn, dogru){
   if(!dogru){ rethink('Bir daha düşün: Güneş bizi görmez bile.'); return; }
@@ -922,7 +922,7 @@ function s4Tavan(btn, dogru){
   devam(()=>{ hide('#s4a'); $('#s4sahne').classList.remove('gizli'); show('#s4b'); });
 }
 function s4Answer(btn, dogru){
-  if(!dogru){ rethink('Bir daha düşün: Ay ne düşünür ne bilir.'); return; }
+  if(!dogru){ rethink('Bir daha düşün: Ay kendini tutamaz.'); return; }
   btn.classList.add('right'); praise(); devam(()=>{ hide('#s4b'); show('#s4c'); });
 }
 
@@ -936,7 +936,7 @@ function s5Kivam(btn, k){
 const S5={toprak:'Toprağa tohum ekilir; kök, içinde rahatça uzanır.', filiz:'Her bahar yeryüzü yeşillerle, meyvelerle bir sofra gibi yeniden donatılır.'};
 function s5Bul(el, k){ bul(el,'#s5',S5[k],'#s5text',()=>{ hide('#s5c'); show('#s5d'); praise(); }); }
 function s5Answer(btn, dogru){
-  if(!dogru){ rethink('Bir daha düşün: Toprak ne düşünür ne seçer.'); return; }
+  if(!dogru){ rethink('Bir daha düşün: Toprak bizi tanımaz.'); return; }
   btn.classList.add('right'); praise(); devam(()=>{ hide('#s5d'); show('#s5e'); });
 }
 
@@ -956,7 +956,7 @@ function s7Davran(btn, dogru){
   btn.classList.add('right'); praise();
   devam(()=>{ hide('#s7a'); show('#s7c'); });
 }
-function s7Done(){ hide('#s7rehber'); hide('#s7hint'); show('#s7d'); }
+function s7Done(){ hide('#s7rehber'); $('#s7hint').textContent='Rehber, misafirlere bunları söyledi.'; show('#s7d'); }
 
 function s8Tahmin(){
   const r=$('#s8a .reveal'); if(r.classList.contains('open')) return;

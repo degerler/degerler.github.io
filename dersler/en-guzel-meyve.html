@@ -287,7 +287,7 @@ h2{font-size:calc(2.5*var(--u));margin:0;text-align:center;color:var(--mavi-koyu
       </div>
       <div class="hidden" id="s1ok" style="text-align:center">
         <div class="card note">Tahminini aklında tut! Ekranlar ilerledikçe köşedeki dört ipucu birer birer dolacak.</div>
-        <div style="margin-top:calc(.8*var(--u))"><button class="btn primary kopru" onclick="nextScreen()">Sofran için kaç şey çalışıyor? ▶</button></div>
+        <div style="margin-top:calc(.8*var(--u))"><button class="btn primary kopru" onclick="nextScreen()">Sofran için kaç şey çalıştırılıyor? ▶</button></div>
       </div>
     </div>
   </section>
@@ -300,14 +300,14 @@ h2{font-size:calc(2.5*var(--u));margin:0;text-align:center;color:var(--mavi-koyu
         <div class="halka h2" role="button" tabindex="0" aria-label="Orta halka" onclick="halka(1)"></div>
         <div class="halka h3" role="button" tabindex="0" aria-label="İç halka" onclick="halka(2)"></div>
         <div class="merkez" role="button" tabindex="0" aria-label="Soru işareti" onclick="merkez2()">?</div>
-        <span class="cip" style="left:50%;top:6.25%">Güneş</span><span class="cip" style="left:93.75%;top:50%">Yağmur</span><span class="cip" style="left:50%;top:93.75%">Toprak</span><span class="cip" style="left:6.25%;top:50%">Hava</span>
+        <span class="cip" style="left:50%;top:6.25%">Güneş</span><span class="cip" style="left:91%;top:50%">Yağmur</span><span class="cip" style="left:50%;top:93.75%">Toprak</span><span class="cip" style="left:9%;top:50%">Hava</span>
         <span class="cip" style="left:72.1%;top:27.9%">Ağaç</span><span class="cip" style="left:72.1%;top:72.1%">Arı</span><span class="cip" style="left:27.9%;top:72.1%">İnek</span><span class="cip" style="left:27.9%;top:27.9%">Tavuk</span>
         <span class="cip" style="left:50%;top:32.25%">Elma</span><span class="cip" style="left:66.9%;top:44.5%">Bal</span><span class="cip" style="left:60.4%;top:64.4%">Süt</span><span class="cip" style="left:39.6%;top:64.4%">Yumurta</span><span class="cip" style="left:33.1%;top:44.5%">Ekmek</span>
       </div>
       <div class="yan">
         <h2>Hepsi Sofraya Bakıyor</h2>
         <div id="s2a" style="text-align:center">
-          <div class="keyq">Bir elma sofrana gelene kadar kaç şey çalışır?</div>
+          <div class="keyq">Bir elma sofrana gelene kadar kaç şey çalıştırılır?</div>
           <div class="row" style="margin-top:calc(.8*var(--u))">
             <button class="btn" onclick="s2Kac()">Bir iki</button>
             <button class="btn" onclick="s2Kac()">Beş on</button>
@@ -326,10 +326,10 @@ h2{font-size:calc(2.5*var(--u));margin:0;text-align:center;color:var(--mavi-koyu
           </div>
         </div>
         <div class="hidden" id="s2d" style="text-align:center">
-          <div class="card note">Güneş sofrayı bilmez, arı seni tanımaz, inek sütünü kime vereceğini bilmez. Yine de hepsi senin sofrana çalıştırılıyor.</div>
+          <div class="card note">Güneş sofrayı bilmez, arı seni tanımaz, inek sütünü kime vereceğini bilmez. Hepsi senin sofrana çalıştırılıyor.</div>
           <div class="keyq" style="margin-top:calc(.8*var(--u))">Bu bize neyi gösteriyor?</div>
           <div class="card reveal" role="button" tabindex="0" onclick="gizli(this,'#s2son',0,'s2')" style="margin-top:calc(.8*var(--u))">
-            <div class="answer">Hiçbir canlıyı aç bırakmayan bir rahmeti gösterir.</div>
+            <div class="answer">Sen daha istemeden sofranı hazırlayan bir rahmeti gösterir.</div>
           </div>
           <div class="hidden" id="s2son" style="margin-top:calc(.8*var(--u))">
             <div class="lead">Sofraya gelen elma kıpkırmızı, güzel kokulu, tatlı.</div>
@@ -382,7 +382,7 @@ h2{font-size:calc(2.5*var(--u));margin:0;text-align:center;color:var(--mavi-koyu
           </div>
         </div>
         <div class="hidden" id="s3d" style="text-align:center">
-          <div class="card note">Elma kokuyu tanımaz; yine de süslenip sana gönderilmiş.</div>
+          <div class="card note">Elma kokusunu seçemez; süslenip sana gönderilmiş.</div>
           <div class="keyq" style="margin-top:calc(.8*var(--u))">Bu bize neyi gösteriyor?</div>
           <div class="card reveal" role="button" tabindex="0" onclick="gizli(this,'#s3son',1,'s3')" style="margin-top:calc(.8*var(--u))">
             <div class="answer">Doyurmakla kalmayıp süsleyerek veren bir ikramı gösterir.</div>
@@ -416,17 +416,17 @@ h2{font-size:calc(2.5*var(--u));margin:0;text-align:center;color:var(--mavi-koyu
         </div>
         <div class="hidden" id="s4c" style="text-align:center">
           <div class="card note">“Elhamdülillah” diyen şunu demiş olur: “Bu elmayı taşıyanlar çok; ama gönderen bir. Bu elma O'nun hediyesi.” Annene, manava da teşekkür edersin; asıl teşekkür ise elmayı gönderenedir.</div>
-          <div class="keyq" style="margin-top:calc(.8*var(--u))">Ağaç, kuru görünen dallarından kıpkırmızı elmalar çıkarmayı kendisi bilebilir mi?</div>
+          <div class="keyq" style="margin-top:calc(.8*var(--u))">Ağacın, sert odunundan kıpkırmızı, tatlı elma çıkarmaya gücü yeter mi?</div>
           <div class="row" style="margin-top:calc(.7*var(--u))">
             <button class="btn big" onclick="s4Answer(this,false)">Evet</button>
             <button class="btn big" onclick="s4Answer(this,true)">Hayır</button>
           </div>
         </div>
         <div class="hidden" id="s4d" style="text-align:center">
-          <div class="card note">Ağaç tat bilmez, renk seçmez; yine de her yıl dalları elmayla donatılıyor.</div>
+          <div class="card note">Ağacın buna gücü yetmez; dalları her yıl elmayla donatılıyor.</div>
           <div class="keyq" style="margin-top:calc(.8*var(--u))">Bu bize neyi gösteriyor?</div>
           <div class="card reveal" role="button" tabindex="0" onclick="gizli(this,'#s4son',2,'s4')" style="margin-top:calc(.8*var(--u))">
-            <div class="answer">Kuru daldan tatlı elma çıkaran bir kudreti gösterir.</div>
+            <div class="answer">Sert odundan sulu, tatlı elma çıkaran bir kudreti gösterir.</div>
           </div>
           <div class="hidden" id="s4son" style="margin-top:calc(.8*var(--u))">
             <div class="lead">Elma bitti. Ya lezzeti?</div>
@@ -457,7 +457,7 @@ h2{font-size:calc(2.5*var(--u));margin:0;text-align:center;color:var(--mavi-koyu
           </div>
           <div class="card acilir" role="button" tabindex="0" onclick="ac(this,'#s5kart .acilir',s5Done)">
             <div class="ad">“Elhamdülillah” diyerek yemek</div>
-            <div class="acik">Lezzet ağızda biter; ama “Bunu bana gönderen beni düşündü” sevinci kalır. Bu teşekkür bir nur olur, Cennet'te bir meyveye döner.</div>
+            <div class="acik">Lezzet ağızda biter; ama “Bu bana hediye olarak gönderildi” sevinci kalır. Bu teşekkür Cennet'te bir meyveye döner.</div>
           </div>
         </div>
       </div>
@@ -472,7 +472,7 @@ h2{font-size:calc(2.5*var(--u));margin:0;text-align:center;color:var(--mavi-koyu
         <div class="card note">Elmanın tadı biter; ama teşekkür edene, elma bitince de süren bir sevinç veriliyor.</div>
         <div class="keyq" style="margin-top:calc(.8*var(--u))">Bu bize neyi gösteriyor?</div>
         <div class="card reveal" role="button" tabindex="0" onclick="gizli(this,'#s5son',3,'s5')" style="margin-top:calc(.8*var(--u))">
-          <div class="answer">Lezzet bitince bizi üzgün bırakmayan bir şefkati gösterir.</div>
+          <div class="answer">Biten lezzetin yerine bitmeyen bir sevinç veren bir şefkati gösterir.</div>
         </div>
         <div class="hidden" id="s5son" style="margin-top:calc(.8*var(--u))">
           <div class="lead">Elmanın güzelliği kendinden değildi. Ya bizdeki güzellikler?</div>
@@ -515,13 +515,14 @@ h2{font-size:calc(2.5*var(--u));margin:0;text-align:center;color:var(--mavi-koyu
           </div>
         </div>
         <div class="hidden" id="s6d" style="text-align:center">
-          <div class="card note">Bizdeki güzellikler de öyle: gözümüz, aklımız, güzel sesimiz, iyi notumuz… Hepsi bize giydirilmiş birer bayramlık gibi. Övülünce ne övünürüz ne yok sayarız; “Elhamdülillah” deriz.</div>
+          <div class="card note">Gözümüz, aklımız, güzel sesimiz… Bunlar da bize giydirilmiş birer bayramlık gibi; güzellik bizim değil, giydirenin.</div>
           <div class="keyq" style="margin-top:calc(.8*var(--u))">Bu bize neyi gösteriyor?</div>
           <div class="card reveal" role="button" tabindex="0" onclick="gizli(this,'#s6son',-1,'s6')" style="margin-top:calc(.8*var(--u))">
             <div class="answer">Güzelliği bize giydirip asıl sahibini unutturmayan bir hikmeti gösterir.</div>
           </div>
           <div class="hidden" id="s6son" style="margin-top:calc(.8*var(--u))">
-            <div class="row"><button class="btn kelime" onclick="kelime('Hikmet','Her şeyi yerli yerinde, faydalı yapmak.')">Hikmet nedir?</button><button class="btn primary kopru" onclick="nextScreen()">Asıl teşekkür kime? ▶</button></div>
+            <div class="lead">Övülünce övünmeyiz, güzelliği yok da saymayız; “Elhamdülillah” deriz.</div>
+            <div class="row" style="margin-top:calc(.5*var(--u))"><button class="btn kelime" onclick="kelime('Hikmet','Her şeyi yerli yerinde, faydalı yapmak.')">Hikmet nedir?</button><button class="btn primary kopru" onclick="nextScreen()">Asıl teşekkür kime? ▶</button></div>
           </div>
         </div>
       </div>
@@ -554,13 +555,13 @@ h2{font-size:calc(2.5*var(--u));margin:0;text-align:center;color:var(--mavi-koyu
         <div class="halka h2 lit"></div>
         <div class="halka h3 lit"></div>
         <div class="merkez" role="button" tabindex="0" aria-label="Soru işareti" onclick="merkez7()" style="cursor:pointer">?</div>
-        <span class="cip" style="left:50%;top:6.25%">Güneş</span><span class="cip" style="left:93.75%;top:50%">Yağmur</span><span class="cip" style="left:50%;top:93.75%">Toprak</span><span class="cip" style="left:6.25%;top:50%">Hava</span>
+        <span class="cip" style="left:50%;top:6.25%">Güneş</span><span class="cip" style="left:91%;top:50%">Yağmur</span><span class="cip" style="left:50%;top:93.75%">Toprak</span><span class="cip" style="left:9%;top:50%">Hava</span>
         <span class="cip" style="left:72.1%;top:27.9%">Ağaç</span><span class="cip" style="left:72.1%;top:72.1%">Arı</span><span class="cip" style="left:27.9%;top:72.1%">İnek</span><span class="cip" style="left:27.9%;top:27.9%">Tavuk</span>
         <span class="cip" style="left:50%;top:32.25%">Elma</span><span class="cip" style="left:66.9%;top:44.5%">Bal</span><span class="cip" style="left:60.4%;top:64.4%">Süt</span><span class="cip" style="left:39.6%;top:64.4%">Yumurta</span><span class="cip" style="left:33.1%;top:44.5%">Ekmek</span>
       </div>
       <div class="sag">
         <div class="lead" id="s7hint">Halkaların ortasındaki soru işaretine dokun.</div>
-        <div class="card gold hidden" id="s7sukur">Güneşten arıya hepsi sofra için; sofra da şükür için. Bütün bu halkalar koca bir ağaç gibi; en güzel meyvesi şükür.</div>
+        <div class="card gold hidden" id="s7sukur">Güneşten arıya hepsi sofraya bakıyor; sofra da bizi şükre çağırıyor. Bütün bu halkalar koca bir ağaç gibi; en güzel meyvesi şükür.</div>
         <div class="hidden" id="s7hok"><button class="btn primary kopru" onclick="s7Son()">Şükreden çocuk ne yapar? ▶</button></div>
       </div>
     </div>
@@ -578,7 +579,7 @@ h2{font-size:calc(2.5*var(--u));margin:0;text-align:center;color:var(--mavi-koyu
           <div class="answer"><div class="keyq" style="color:var(--yesil-koyu);font-size:calc(2.2*var(--u))">“Bu bize neyi gösteriyor?”</div><div>Bu hafta sofrandaki bir nimete bakınca sen de sor!</div></div>
         </div>
         <div class="card note" style="text-align:left">
-          <b>Şükür dedektifi (bu hafta):</b> Her gün sofrana gelen bir nimeti fark et: elmayı, ekmeği, suyu… Onu sana ulaştıran halkaları düşün. Sen O'na ne dedin?<br>
+          <b>Şükür dedektifi (bu hafta):</b> Her gün sofrana gelen bir nimeti fark et: elmayı, ekmeği, suyu… Onun hangi halkalardan geçirilip sana ulaştırıldığını düşün. Gönderene ne dedin?<br>
           <i>Misal: Kahvaltıda bal yedim; arıyı, çiçeği, güneşi düşündüm, “Elhamdülillah” dedim.</i>
         </div>
       </div>
@@ -771,16 +772,16 @@ function halka(i){
 function merkez2(){
   if(halkaSira<3 || !$('#s2c').classList.contains('hidden') || DEVAM[2]) return;
   beep('ok'); $('#s2text').textContent='Ortadaki soru işareti dersin sonunda açılacak.';
-  devam(()=>{ hide('#s2b'); show('#s2c'); praise(); });
+  devam(()=>{ hide('#s2b'); show('#s2c'); });
 }
 function s2Answer(btn, dogru){
-  if(!dogru){ rethink('Bir daha düşün: Güneşin ne gözü var ne aklı.'); return; }
+  if(!dogru){ rethink('Bir daha düşün: Güneş sofranı göremez.'); return; }
   btn.classList.add('right'); praise(); devam(()=>{ hide('#s2c'); show('#s2d'); });
 }
 
 function s3Oy(i){
   $$('[onclick^="s3Oy("]').forEach((b,j)=>b.classList.toggle('right', j===i));
-  showFeedback('Şimdi ikisini karşılaştıralım.', true);
+  showFeedback('Şimdi ikisine yakından bakalım.');
   devam(()=>{ hide('#s3a'); show('#s3b'); });
 }
 function s3Done(){ hide('#s3b'); show('#s3c'); }
@@ -796,7 +797,7 @@ function s4Kime(btn, k){
   devam(()=>{ hide('#s4a'); show('#s4c'); });
 }
 function s4Answer(btn, dogru){
-  if(!dogru){ rethink('Bir daha düşün: Ağacın ne aklı var ne eli.'); return; }
+  if(!dogru){ rethink('Bir daha düşün: Ağaç odundur; odun şeker yapamaz.'); return; }
   btn.classList.add('right'); praise(); devam(()=>{ hide('#s4c'); show('#s4d'); });
 }
 
@@ -807,7 +808,7 @@ function s5Sure(btn, dogru){
 }
 function s5Done(){ hide('#s5hint'); show('#s5c'); }
 function s5Answer(btn, dogru){
-  if(!dogru){ rethink('Bir daha düşün: Elmanın aklı yok ki seni düşünsün.'); return; }
+  if(!dogru){ rethink('Bir daha düşün: Elma yenince biter; kendini sende tutamaz.'); return; }
   btn.classList.add('right'); praise(); devam(()=>{ hide('#s5c'); show('#s5d'); });
 }
 
@@ -817,10 +818,10 @@ function s6Ara(btn, dogru){
   devam(()=>{ hide('#s6a'); show('#s6b'); });
 }
 function s6Answer(btn, dogru){
-  if(!dogru){ rethink('Bir daha düşün: Çubuğun kendi tadı yok ki salkıma versin.'); return; }
+  if(!dogru){ rethink('Bir daha düşün: Çubuk kupkuru; kendinde olmayan tadı veremez.'); return; }
   btn.classList.add('right'); praise(); devam(()=>{ hide('#s6b'); show('#s6c'); });
 }
-const S6B={hic:'Bir daha düşün: Güzelliği yok saymak, bayramlığı giydireni üzer.', ben:'Bir daha düşün: Güzellik bayramlığın; sen onu sadece giydin.'};
+const S6B={hic:'Bir daha düşün: Bayramlık güzel; yok sayarsan giydirene teşekkür etmemiş olursun.', ben:'Bir daha düşün: Güzellik bayramlığın; sen onu sadece giydin.'};
 function s6Bayram(btn, k){
   if(k!=='dogru'){ rethink(S6B[k]); return; }
   btn.classList.add('right'); showFeedback('İşte doğrusu! Güzelliği görürsün, sahibini unutmazsın.');

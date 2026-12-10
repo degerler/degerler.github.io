@@ -301,13 +301,13 @@ h2{font-size:calc(2.5*var(--u));margin:0;text-align:center;color:var(--mavi-koyu
       <div class="sahne genis">
         <img data-img="G01" alt="Çam ormanında derin nefes alan çocuk; göğsünde iki akciğer">
         <div class="imgfallback">Görsel bekleniyor: G01 — çam ormanında nefes alan çocuk</div>
-        <button class="hotspot hidden ust" style="left:46%;top:16%;width:7.5%;height:10%" onclick="s2Bul(this,'burun')" aria-label="Burun"><span class="tag">Burun</span></button>
+        <button class="hotspot hidden ust" style="left:47%;top:19%;width:7.5%;height:10%" onclick="s2Bul(this,'burun')" aria-label="Burun"><span class="tag">Burun</span></button>
         <button class="hotspot hidden" style="left:40%;top:34%;width:12%;height:22%" onclick="s2Bul(this,'akciger')" aria-label="Akciğerler"><span class="tag">Akciğerler</span></button>
       </div>
       <div class="yan">
         <h2>Hava Nereye Gidiyor?</h2>
         <div id="s2a" style="text-align:center">
-          <div class="keyq">Derin bir nefes aldın. Hava nereye gitti?</div>
+          <div class="keyq">Derin bir nefes alınca hava nereye gider?</div>
           <div class="row" style="margin-top:calc(.8*var(--u))">
             <button class="btn" onclick="s2Hava(this,'mide')">Mideme</button>
             <button class="btn" onclick="s2Hava(this,'akciger')">Akciğerlerime</button>
@@ -319,18 +319,18 @@ h2{font-size:calc(2.5*var(--u));margin:0;text-align:center;color:var(--mavi-koyu
           <div class="card hidden" id="s2text" style="margin-top:calc(.8*var(--u))"></div>
         </div>
         <div class="hidden" id="s2c" style="text-align:center">
-          <div class="card note">Havanın burnumuza getirilmesi bir nimet; akciğere ulaşıp kana geçmesi ayrı bir nimet. Astımı olan birinin hava yolları bazen daralır; nefes almakta zorlanır.</div>
-          <div class="keyq" style="margin-top:calc(.8*var(--u))">Akciğer, havanın hangi kısmının kana geçeceğini kendisi bilebilir mi?</div>
+          <div class="card note">Astımı olan birinin hava yolları bazen daralır; nefes almak zorlaşır. Rahatça alınan her nefes ayrı bir nimet.</div>
+          <div class="keyq" style="margin-top:calc(.8*var(--u))">Akciğer, havanın hangi kısmının kana geçeceğini kendisi seçebilir mi?</div>
           <div class="row" style="margin-top:calc(.7*var(--u))">
             <button class="btn big" onclick="s2Answer(this,false)">Evet</button>
             <button class="btn big" onclick="s2Answer(this,true)">Hayır</button>
           </div>
         </div>
         <div class="hidden" id="s2d" style="text-align:center">
-          <div class="card note">Akciğer havayı tanımaz; yine de her nefeste işe yarayan kısım kana geçiriliyor, kullanılmışı dışarı çıkarılıyor.</div>
+          <div class="card note">Akciğer seçemez. Her nefeste bize gereken kısım kana geçiriliyor, işi biten kısım dışarı çıkarılıyor.</div>
           <div class="keyq" style="margin-top:calc(.8*var(--u))">Bu bize neyi gösteriyor?</div>
           <div class="card reveal" role="button" tabindex="0" onclick="gizli(this,'#s2son',0,'s2')" style="margin-top:calc(.8*var(--u))">
-            <div class="answer">Bu ince ayırmayı hiç şaşırmadan yaptıran bir hikmeti gösterir.</div>
+            <div class="answer">Her nefeste bize gerekeni ayırıp veren bir hikmeti gösterir.</div>
           </div>
           <div class="hidden" id="s2son" style="margin-top:calc(.8*var(--u))">
             <div class="lead">Hava kana geçti; şimdi bütün vücuda ulaşmalı.</div>
@@ -385,7 +385,7 @@ h2{font-size:calc(2.5*var(--u));margin:0;text-align:center;color:var(--mavi-koyu
           </div>
         </div>
         <div class="hidden" id="s3d" style="text-align:center">
-          <div class="card note">Kalbini ne sen attırıyorsun ne kalbin kendisi karar veriyor. Ders dinlerken de, koşarken de, sofrada otururken de bir an bile unutulmadan attırılıyor.</div>
+          <div class="card note">Kalbine atmasını sen hatırlatmıyorsun; kalbin de kendi kendine karar veremez. Ders dinlerken de, koşarken de, sofrada otururken de hiç aksatılmadan attırılıyor.</div>
           <div class="keyq" style="margin-top:calc(.8*var(--u))">Bu bize neyi gösteriyor?</div>
           <div class="card reveal" role="button" tabindex="0" onclick="gizli(this,'#s3son',1,'s3')" style="margin-top:calc(.8*var(--u))">
             <div class="answer">Biz unutsak da bizi hiç unutmayan bir şefkati gösterir.</div>
@@ -442,7 +442,7 @@ h2{font-size:calc(2.5*var(--u));margin:0;text-align:center;color:var(--mavi-koyu
         </div>
       </div>
       <div class="hidden" id="s4d">
-        <div class="card note">Karaciğer hesap bilmez; yine de tokken şeker saklanıyor, acıkınca kana veriliyor. Bunca iş birbirine karıştırılmadan yaptırılıyor.</div>
+        <div class="card note">Karaciğer bunu bilemez. Yüzlerce işin her biri tam zamanında, birbirine karıştırılmadan yaptırılıyor.</div>
         <div class="keyq" style="margin-top:calc(.8*var(--u))">Bu bize neyi gösteriyor?</div>
         <div class="card reveal" role="button" tabindex="0" onclick="gizli(this,'#s4son',2,'s4')" style="margin-top:calc(.8*var(--u))">
           <div class="answer">Her işin vaktini ve ölçüsünü şaşırmayan bir ilmi gösterir.</div>
@@ -485,10 +485,10 @@ h2{font-size:calc(2.5*var(--u));margin:0;text-align:center;color:var(--mavi-koyu
           </div>
         </div>
         <div class="hidden" id="s5d" style="text-align:center">
-          <div class="card note">Koca makineye hasta haftada birkaç gün, saatlerce bağlı oturur. Yumruk kadar böbreğin ise sen uyurken de oynarken de, senin haberin olmadan çalıştırılıyor.</div>
+          <div class="card note">Makine koca, böbreğin yumruk kadar. Böbreğin sen uyurken de oynarken de, senin haberin olmadan çalıştırılıyor.</div>
           <div class="keyq" style="margin-top:calc(.8*var(--u))">Bu bize neyi gösteriyor?</div>
           <div class="card reveal" role="button" tabindex="0" onclick="gizli(this,'#s5son',3,'s5')" style="margin-top:calc(.8*var(--u))">
-            <div class="answer">Hiç uyumayan, hiç yorulmayan bir kudreti gösterir.</div>
+            <div class="answer">Koca makinenin işini yumruk kadar bir şeyle gördüren bir kudreti gösterir.</div>
           </div>
           <div class="hidden" id="s5son" style="margin-top:calc(.8*var(--u))">
             <div class="row"><button class="btn kelime" onclick="kelime('Kudret','Her şeye gücü yetmek.')">Kudret nedir?</button><button class="btn primary kopru" onclick="nextScreen()">Tahminin doğru çıktı mı? ▶</button></div>
@@ -511,9 +511,9 @@ h2{font-size:calc(2.5*var(--u));margin:0;text-align:center;color:var(--mavi-koyu
               <div><b>Akciğer:</b> Hava kana geçiriliyor.</div>
               <div><b>Kalp:</b> Ben hatırlatmasam da attırılıyor.</div>
               <div><b>Karaciğer:</b> Yüzlerce iş karışmadan görülüyor.</div>
-              <div><b>Böbrek:</b> Koca makine yetişemez.</div>
+              <div><b>Böbrek:</b> Ben uyurken de çalıştırılıyor.</div>
             </div>
-            <div style="margin-top:calc(.8*var(--u))">Bu fabrikaların hiçbirini ben kurmadım, hiçbirini ben çalıştırmıyorum. Hepsi benim için, benden habersiz çalıştırılıyor.</div>
+            <div style="margin-top:calc(.8*var(--u))">Bu fabrikaların hiçbirini ben kurmadım, hiçbirini ben çalıştırmıyorum. Hepsi benim için, ben farkında bile olmadan çalıştırılıyor.</div>
             <div class="kaynak" id="s6tahmin"></div>
           </div>
         </div>
@@ -535,7 +535,7 @@ h2{font-size:calc(2.5*var(--u));margin:0;text-align:center;color:var(--mavi-koyu
         </div>
         <div class="card note" style="text-align:left">
           <b>Şükür dedektifi (bu hafta):</b> Her gün içindeki fabrikalardan birini fark et: koşunca hızlanan kalbini, derin nefesini, içtiğin suyu… Onu senin için kim çalıştırıyor? Sen O'na ne dedin?<br>
-          <i>Misal: Teneffüste koştum, kalbim hızlı hızlı attı; “Ben hiç uğraşmadan çalışıyor” diye düşündüm, “Elhamdülillah” dedim.</i>
+          <i>Misal: Teneffüste koştum, kalbim hızlı hızlı attı; “Ben hiç uğraşmadan çalıştırılıyor” diye düşündüm, “Elhamdülillah” dedim.</i>
         </div>
       </div>
       <div class="row hidden" id="s6bit">
@@ -678,7 +678,7 @@ function ac(el, sel, sonra){
   if(sonra && $$(sel).every(k=>k.classList.contains('open'))) devam(sonra);
 }
 
-const IPUCU=['Hava, ben bilmeden kana geçiriliyor.','Ben hatırlatmasam da kalbim attırılıyor.','Yüzlerce iş, ben bilmeden yaptırılıyor.','Koca makine, yumruk kadar böbreğe yetişemez.'];
+const IPUCU=['Hava, ben bilmeden kana geçiriliyor.','Ben hatırlatmasam da kalbim attırılıyor.','Yüzlerce iş, ben bilmeden yaptırılıyor.','Böbreğim, ben uyurken de çalıştırılıyor.'];
 function kelime(ad, mana){ showFeedback(ad+': '+mana); }
 function ipucu(i){
   const s=$$('#ipucu span')[i];
@@ -697,7 +697,7 @@ function gizli(el, id, k, yildiz){
 function s1Var(btn, dogru){
   if(!$('#s1a .btn.right')){
     $$('#s1a .btn')[0].classList.add('right');
-    if(dogru) showFeedback('Doğru! Hem de birden fazla.'); else showFeedback('Bir daha düşün: Sen otururken de nefes alıyorsun.', true);
+    if(dogru) showFeedback('Doğru! Hem de birden fazla.'); else showFeedback('Sen otururken de nefes alıyorsun, kalbin atıyor.');
     devam(()=>{ hide('#s1a'); show('#s1b'); });
   }
 }let S1='';
@@ -721,7 +721,7 @@ function s2Bul(el, k){
   if($$('#s2 .hotspot').every(h=>h.classList.contains('found'))) devam(()=>{ hide('#s2b'); show('#s2c'); praise(); });
 }
 function s2Answer(btn, dogru){
-  if(!dogru){ rethink('Bir daha düşün: Akciğerin ne gözü var ne aklı.'); return; }
+  if(!dogru){ rethink('Bir daha düşün: Akciğer havanın içinde ne olduğunu göremez.'); return; }
   btn.classList.add('right'); praise(); devam(()=>{ hide('#s2c'); show('#s2d'); });
 }
 
@@ -745,7 +745,7 @@ function s4Organ(btn, k){
 }
 function s4Done(){ hide('#s4hint'); show('#s4c'); }
 function s4Answer(btn, dogru){
-  if(!dogru){ rethink('Bir daha düşün: Karaciğer ne saat bilir ne takvim.'); return; }
+  if(!dogru){ rethink('Bir daha düşün: Karaciğer senin ne zaman acıktığını göremez.'); return; }
   btn.classList.add('right'); praise(); devam(()=>{ hide('#s4c'); show('#s4d'); });
 }
 
