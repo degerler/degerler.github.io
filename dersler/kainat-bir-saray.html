@@ -572,16 +572,8 @@ h2{font-size:calc(2.5*var(--u));margin:0;text-align:center;color:var(--mavi-koyu
           <button class="btn big" onclick="s7Davran(this,true)">Sarayın sahibi ne isterse ona göre</button>
         </div>
       </div>
-      <div class="hidden" id="s7b">
-        <div class="lead">Ama padişah görünmüyor.</div>
-        <div class="keyq" style="margin-top:calc(.8*var(--u))">Misafir, padişahın ne istediğini kendi kendine bilebilir mi?</div>
-        <div class="row" style="margin-top:calc(.7*var(--u))">
-          <button class="btn big" onclick="s7Answer(this,false)">Evet</button>
-          <button class="btn big" onclick="s7Answer(this,true)">Hayır</button>
-        </div>
-      </div>
       <div class="hidden" id="s7c">
-        <div class="card note" id="s7rehber">Padişah misafirlerini bilmez hâlde bırakmadı: bir rehber gönderdi. Rehber sarayı gezdirir, süslerin ne anlattığını öğretir, padişahın sözlerini söyler.</div>
+        <div class="card note" id="s7rehber">Sarayın sahibi ne istediğini misafirlerine bildirmek için bir rehber gönderdi. Rehber sarayı gezdirir, süslerin ne anlattığını öğretir, padişahın sözlerini söyler.</div>
         <div class="lead" id="s7hint" style="margin-top:calc(.8*var(--u))">Rehberin sözleri. Kartlara dokun.</div>
         <div class="izgara k4" id="s7kart" style="margin-top:calc(.7*var(--u))">
           <div class="card acilir" role="button" tabindex="0" onclick="ac(this,'#s7kart .acilir',s7Done)">
@@ -962,11 +954,7 @@ function s6Answer(btn, dogru){
 function s7Davran(btn, dogru){
   if(!dogru){ rethink('Bir daha düşün: Başkasının evinde, ev sahibinin istediği gibi davranırız.'); return; }
   btn.classList.add('right'); praise();
-  devam(()=>{ hide('#s7a'); show('#s7b'); });
-}
-function s7Answer(btn, dogru){
-  if(!dogru){ rethink('Bir daha düşün: Görünmeyen birinin ne istediğini kendi kendimize bilemeyiz.'); return; }
-  btn.classList.add('right'); praise(); devam(()=>{ hide('#s7b'); show('#s7c'); });
+  devam(()=>{ hide('#s7a'); show('#s7c'); });
 }
 function s7Done(){ hide('#s7rehber'); hide('#s7hint'); show('#s7d'); }
 
