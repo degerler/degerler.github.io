@@ -240,7 +240,7 @@ h2{font-size:calc(2.5*var(--u));margin:0;text-align:center;color:var(--mavi-koyu
 #s3 .izgara .acilir{min-height:calc(6.6*var(--u));display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:calc(.4*var(--u))}
 #s4 .sahne .dropzone{position:absolute;padding:calc(.3*var(--u));z-index:2;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:calc(.3*var(--u));background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.95);animation:pulse 1.8s ease-in-out infinite}
 #s4 .sahne .dropzone.over{background:rgba(191,227,245,.55);border-color:var(--yesil)}
-#s4 .sahne .dropzone .dragcard{width:auto;white-space:nowrap;min-height:0;font-size:calc(1.15*var(--u));padding:calc(.3*var(--u)) calc(.7*var(--u))}
+#s4 .sahne .dropzone .dragcard{width:auto;white-space:nowrap;min-height:0;font-size:calc(1*var(--u));padding:calc(.3*var(--u)) calc(.7*var(--u))}
 #s4 .sahne .dropzone[data-drop="yun"]{justify-content:flex-start}
 #s4 .tray .dragcard{min-width:calc(11*var(--u));font-size:calc(1.6*var(--u))}
 #s5 .ust{display:flex;gap:calc(1.6*var(--u));width:min(92%,calc(92*var(--u)));align-items:stretch}
@@ -282,7 +282,8 @@ h2{font-size:calc(2.5*var(--u));margin:0;text-align:center;color:var(--mavi-koyu
   <!-- ================= EKRAN 1 — GÖZÜM KAPALIYKEN ================= -->
   <section class="screen" id="s1">
     <h2>Gözüm Kapalıyken</h2>
-    <div id="s1a" style="text-align:center;display:flex;flex-direction:column;align-items:center;gap:calc(1*var(--u))">      <div class="uc">
+    <div id="s1a" style="text-align:center;display:flex;flex-direction:column;align-items:center;gap:calc(1*var(--u))">      <div class="lead">Kartlara dokun, birlikte düşünelim.</div>
+      <div class="uc">
         <button class="card duyu" onclick="s1Duyu(this,0)"><span class="ikon">👂</span><span class="ad">Ses</span></button>
         <button class="card duyu" onclick="s1Duyu(this,1)"><span class="ikon">👃</span><span class="ad">Koku</span></button>
         <button class="card duyu" onclick="s1Duyu(this,2)"><span class="ikon">✋</span><span class="ad">Dokunuş</span></button>
@@ -311,7 +312,7 @@ h2{font-size:calc(2.5*var(--u));margin:0;text-align:center;color:var(--mavi-koyu
         <div class="imgfallback">Görsel bekleniyor: G01 — bahçede dinleyen çocuk</div>
         <button class="hotspot hidden" style="left:74%;top:2%;width:12%;height:20%" onclick="s2Bul(this,'kus')" aria-label="Kuş"><span class="tag">Kuş</span></button>
         <button class="hotspot hidden ust" style="left:2%;top:68%;width:30%;height:20%" onclick="s2Bul(this,'dere')" aria-label="Dere"><span class="tag">Dere</span></button>
-        <button class="hotspot hidden" style="left:44%;top:22%;width:18%;height:18%" onclick="s2Bul(this,'kulak')" aria-label="Kulak"><span class="tag">Kulak</span></button>
+        <button class="hotspot hidden" style="left:53%;top:26%;width:10%;height:14%" onclick="s2Bul(this,'kulak')" aria-label="Kulak"><span class="tag">Kulak</span></button>
       </div>
       <div class="yan">
         <h2>Kulağım</h2>
@@ -330,7 +331,7 @@ h2{font-size:calc(2.5*var(--u));margin:0;text-align:center;color:var(--mavi-koyu
           </div>
         </div>
         <div class="hidden" id="s2d" style="text-align:center">
-          <div class="card note">O kemikleri sen yerleştirmedin; yine de her biri, sen doğmadan yerli yerinde yaratılmış.</div>
+          <div class="card note">O kemikleri sen yerleştirmedin. Kuşun, derenin sesini duyabilesin diye sen doğmadan hazırlanmış.</div>
           <div class="keyq" style="margin-top:calc(.8*var(--u))">Bu bize neyi gösteriyor?</div>
           <div class="card reveal" role="button" tabindex="0" onclick="gizli(this,'#s2son',0,'s2')" style="margin-top:calc(.8*var(--u))">
             <div class="answer">Bize güzel sesleri işittiren bir rahmeti gösterir.</div>
@@ -358,7 +359,7 @@ h2{font-size:calc(2.5*var(--u));margin:0;text-align:center;color:var(--mavi-koyu
           <div class="izgara k2" id="s3kart" style="margin-top:calc(.6*var(--u))">
             <div class="card acilir" role="button" tabindex="0" onclick="ac(this,'#s3kart .acilir',s3Done)"><div class="ad">Taze ekmek</div><div class="acik">“Sofra hazır, buyur!”</div></div>
             <div class="card acilir" role="button" tabindex="0" onclick="ac(this,'#s3kart .acilir',s3Done)"><div class="ad">Gül</div><div class="acik">“Gül açmış!”</div></div>
-            <div class="card acilir" role="button" tabindex="0" onclick="ac(this,'#s3kart .acilir',s3Done)"><div class="ad">Yanık kokusu</div><div class="acik">“Dikkat! Bir şey yanıyor.”</div></div>
+            <div class="card acilir" role="button" tabindex="0" onclick="ac(this,'#s3kart .acilir',s3Done)"><div class="ad">Yanık kokusu</div><div class="acik">“Dikkat! Bir şey yanıyor.” Büyüğüne haber ver.</div></div>
             <div class="card acilir" role="button" tabindex="0" onclick="ac(this,'#s3kart .acilir',s3Done)"><div class="ad">Bozuk süt</div><div class="acik">“Bunu içme!”</div></div>
           </div>
         </div>
@@ -371,14 +372,14 @@ h2{font-size:calc(2.5*var(--u));margin:0;text-align:center;color:var(--mavi-koyu
           </div>
         </div>
         <div class="hidden" id="s3c" style="text-align:center">
-          <div class="card note">Gül senin burnunu tanımaz; yine de kokusu her bahar sana ulaştırılıyor.</div>
+          <div class="card note">Gül kokusunu kendisi seçemez; burnumuzun seveceği koku ona verilmiş.</div>
           <div class="keyq" style="margin-top:calc(.8*var(--u))">Bu bize neyi gösteriyor?</div>
           <div class="card reveal" role="button" tabindex="0" onclick="gizli(this,'#s3son',1,'s3')" style="margin-top:calc(.8*var(--u))">
             <div class="answer">Kokuyu da burnu da birbirine uygun yapan bir hikmeti gösterir.</div>
           </div>
           <div class="hidden" id="s3son" style="margin-top:calc(.8*var(--u))">
             <div class="lead">Gözün hâlâ kapalı; masada üç şey var.</div>
-            <div class="row" style="margin-top:calc(.5*var(--u))"><button class="btn kelime" onclick="kelime('Hikmet','Her şeyi yerli yerinde, faydalı yapmak.')">Hikmet nedir?</button><button class="btn primary kopru" onclick="nextScreen()">Gözün bağlıyken elinle neleri tanırsın? ▶</button></div>
+            <div class="row" style="margin-top:calc(.5*var(--u))"><button class="btn kelime" onclick="kelime('Hikmet','Her şeyi yerli yerinde, faydalı yapmak.')">Hikmet nedir?</button><button class="btn primary kopru" onclick="nextScreen()">Elinle neleri tanırsın? ▶</button></div>
           </div>
         </div>
       </div>
@@ -392,7 +393,7 @@ h2{font-size:calc(2.5*var(--u));margin:0;text-align:center;color:var(--mavi-koyu
         <img data-img="G03" alt="Gözü bağlı çocuk masadaki taşı, yün yumağını ve kozalağı dokunarak tanıyor; yanında gülümseyen babası">
         <div class="imgfallback">Görsel bekleniyor: G03 — gözü bağlı dokunan çocuk</div>
         <div class="dropzone" data-drop="tas" tabindex="0" aria-label="Taş" style="left:32%;top:70%;width:14%;height:16%"></div>
-        <div class="dropzone" data-drop="yun" tabindex="0" aria-label="Yün yumağı" style="left:46%;top:66%;width:10%;height:20%"></div>
+        <div class="dropzone" data-drop="yun" tabindex="0" aria-label="Yün yumağı" style="left:45.5%;top:66%;width:10.5%;height:20%"></div>
         <div class="dropzone" data-drop="kozalak" tabindex="0" aria-label="Kozalak" style="left:56%;top:64%;width:10%;height:20%"></div>
       </div>
       <div class="yan">
@@ -420,7 +421,7 @@ h2{font-size:calc(2.5*var(--u));margin:0;text-align:center;color:var(--mavi-koyu
           </div>
         </div>
         <div class="hidden" id="s4d" style="text-align:center">
-          <div class="card note">El, sıcağın yakacağını bilmez; yine de o an bardaktan uzaklaştırılıyor.</div>
+          <div class="card note">El düşünemez; sen daha karar vermeden sıcaktan korunuyor.</div>
           <div class="keyq" style="margin-top:calc(.8*var(--u))">Bu bize neyi gösteriyor?</div>
           <div class="card reveal" role="button" tabindex="0" onclick="gizli(this,'#s4son',2,'s4')" style="margin-top:calc(.8*var(--u))">
             <div class="answer">Haberimiz olmadan bizi düşünen bir şefkati gösterir.</div>
@@ -460,7 +461,7 @@ h2{font-size:calc(2.5*var(--u));margin:0;text-align:center;color:var(--mavi-koyu
         <button class="btn" onclick="s5Sec(this)">Kulağını kötü sözlere değil, güzel seslere açar.</button>
         <button class="btn" onclick="s5Sec(this)">Kulağını, burnunu, elini temiz tutar.</button>
         <button class="btn" onclick="s5Sec(this)">Güzel bir koku alınca “Elhamdülillah” der.</button>
-        <button class="btn" onclick="s5Sec(this)">Görmeyen yahut duymayan bir arkadaşıyla oyun kurar, gerekince yardım eder.</button>
+        <button class="btn" onclick="s5Sec(this)">Görmeyen ya da duymayan bir arkadaşıyla oyun kurar, gerekince yardım eder.</button>
       </div>
       <div class="ust hidden" id="s5bok">
         <div class="card reveal" role="button" tabindex="0" onclick="s5Gizli(this)">
@@ -713,7 +714,7 @@ function goster2(el, gizle, id){
   devam(()=>{ gizle.forEach(hide); show(id); });
 }
 
-const S1G=['<b>Ses:</b> Bu ne sesi?','<b>Koku:</b> Bu ne kokusu?','<b>Dokunuş:</b> Elindeki ne?'];
+const S1G=['<b>Ses:</b> Gözün kapalıyken sesinden kimi, neyi tanırsın?','<b>Koku:</b> Gözün kapalıyken kokusundan neyi tanırsın?','<b>Dokunuş:</b> Gözün kapalıyken dokununca neyi tanırsın?'];
 let s1Say={};
 function s1Duyu(btn, i){
   btn.classList.add('open'); beep('ok');
@@ -754,7 +755,7 @@ function s3Answer(btn, dogru){
 
 function s4Done(){ devam(()=>{ hide('#s4a'); show('#s4b'); praise(); }); }
 function s4Answer(btn, dogru){
-  if(!dogru){ rethink('Bir daha düşün: Elin aklı yok ki düşünsün.'); return; }
+  if(!dogru){ rethink('Bir daha düşün: Düşünmek elin işi değil.'); return; }
   btn.classList.add('right'); praise(); devam(()=>{ hide('#s4b'); hide('#s4c'); show('#s4d'); });
 }
 
@@ -769,7 +770,7 @@ let s5Say=0;
 function s5Sec(btn){
   if(btn.classList.contains('right')) return;
   btn.classList.add('right','pop'); beep('ok'); s5Say++;
-  if(s5Say===2){ $('#s5hint').textContent='Güzel! Pencerelerini güzel kullanan, nimetin kıymetini bilir.'; giveStar('s5'); praise(); devam(()=>{ show('#s5bok'); show('#s5bit'); }); }
+  if(s5Say===2){ $('#s5hint').textContent='Aferin! Pencerelerini iyiye kullanan, nimetin kıymetini bilir.'; giveStar('s5'); praise(); devam(()=>{ show('#s5bok'); show('#s5bit'); }); }
 }
 function s5Gizli(el){ if(el.classList.contains('open')) return; el.classList.add('open'); beep('ok'); }
 
