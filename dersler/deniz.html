@@ -283,8 +283,8 @@ h2{font-size:calc(2.5*var(--u));margin:0;text-align:center;color:var(--mavi-koyu
         <img data-img="G01" alt="Mutfakta ağzına kadar dolu bir bardakla aceleyle yürüyen oğlan; bardaktan su taşıp yere dökülüyor">
         <img data-img="G02" class="gece-img" alt="Güneşli, sakin bir kıyı: solda ve ortada ufka kadar uzanan mavi deniz, sağda kumsal ve kıyı kasabası, kumsalda arkası dönük denize bakan oğlan">
         <div class="imgfallback">Görsel bekleniyor: G01 ve G02 — dökülen bardak ve sakin deniz</div>
-        <button class="hotspot hidden gece-hs" style="left:2%;top:40%;width:50%;height:36%" onclick="s1Bul(this,'deniz')" aria-label="Deniz"><span class="tag">Deniz</span></button>
-        <button class="hotspot hidden gece-hs" style="left:48%;top:14%;width:50%;height:30%" onclick="s1Bul(this,'kiyi')" aria-label="Kıyı"><span class="tag">Kıyı</span></button>
+        <button class="hotspot hidden gece-hs" style="left:26%;top:63%;width:40%;height:28%" onclick="s1Bul(this,'cizgi')" aria-label="Dalganın durduğu çizgi"><span class="tag">Dalganın çizgisi</span></button>
+        <button class="hotspot hidden gece-hs" style="left:48%;top:14%;width:50%;height:30%" onclick="s1Bul(this,'evler')" aria-label="Kuru kalan evler"><span class="tag">Kuru evler</span></button>
       </div>
       <div class="yan">
         <h2>Deniz Neden<br>Dökülmez?</h2>
@@ -297,8 +297,8 @@ h2{font-size:calc(2.5*var(--u));margin:0;text-align:center;color:var(--mavi-koyu
           </div>
         </div>
         <div class="hidden" id="s1b" style="text-align:center">
-          <div class="card note">Dünyamız güneşin etrafında bir saniyede otuz kilometre yol alıyor. Üstünde de koca denizler var.</div>
-          <div class="lead" style="margin-top:calc(.7*var(--u))">Resimde bul: deniz ve kıyı.</div>
+          <div class="card note">Dünyamız güneşin etrafında bir saniyede otuz kilometre yol alıyor. Üstündeki denizlerde de sayısız kova dolusu su var.</div>
+          <div class="lead" style="margin-top:calc(.7*var(--u))">Resimde bul: dalganın durduğu çizgi ve kuru kalan evler.</div>
           <div class="card bultext hidden" id="s1text" style="margin-top:calc(.8*var(--u))"></div>
         </div>
         <div class="hidden" id="s1c" style="text-align:center">
@@ -738,7 +738,7 @@ function s1Bardak(btn, dogru){
   btn.classList.add('right'); praise();
   devam(()=>{ hide('#s1a'); $('#s1sahne').classList.add('gece'); show('#s1b'); $$('#s1 .hotspot').forEach(h=>h.classList.remove('hidden')); });
 }
-const S1={deniz:'Deniz ufka kadar uzanıyor; içinde sayısız kova dolusu su var.', kiyi:'Bu kıyıda deniz yerinde; kasabanın evleri kuru.'};
+const S1={cizgi:'Dalga kumsala kadar gelip bu çizgide geri dönüyor.', evler:'Evler denizin hemen yanında; kapıları, bahçeleri kupkuru.'};
 function s1Bul(el, k){ bul(el,'#s1',S1[k],'#s1text',()=>{ hide('#s1b'); show('#s1c'); praise(); }); }
 function s1Answer(btn, dogru){
   if(!dogru){ rethink('Bir daha düşün: Bir bardak su bile koşunca dökülüyor.'); return; }
