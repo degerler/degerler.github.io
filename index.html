@@ -60,6 +60,11 @@ a.kart:hover .ad,a.kart:focus-visible .ad{color:var(--yesil-koyu)}
     <p class="aciklama">İki yolcu, bir hediye, bir antika, bir fener: her hikâye büyük bir hakikati çocuğun anlayacağı bir misalle açar.</p>
     <div class="izgara" id="temsil"></div>
   </section>
+  <section>
+    <h2>Kâinattan Sormak</h2>
+    <p class="aciklama">Bir yolcu uzaya, gökyüzüne, denize, dağa sorar; her biri ona “Bana bak” der. Münâcât ve Âyetü'l-Kübrâ'dan.</p>
+    <div class="izgara" id="sormak"></div>
+  </section>
 </main>
 <a id="geribildirim" href="https://forms.gle/k33VZTtD6bof1jLc8" target="_blank" rel="noopener">Geri bildirim</a>
 <script>
@@ -78,7 +83,14 @@ const DERSLER = [
   {id:"saadet-imanda", ad:"Saadet İmandadır", konu:"İki Yolcu ve İki Kardeş"},
   {id:"her-hayrin-basi", ad:"Her Hayrın Başı", konu:"Tükenmez Kuvvet, Bitmez Bereket"},
   {id:"insanin-kiymeti", ad:"İnsanın Kıymeti", konu:"Antika Bir Sanat Eseri"},
-  {id:"imanin-nuru", ad:"İman Bir Nurdur", konu:"Cep Feneri ve Büyük Lamba"}
+  {id:"imanin-nuru", ad:"İman Bir Nurdur", konu:"Cep Feneri ve Büyük Lamba"},
+  {id:"1-uzay", bolum:"sormak", no:1, ad:"Uzaya Sormak", konu:"Yıldızlar, Gezegenler, Güneş", resim:"1-uzay.svg", hazirlaniyor:true},
+  {id:"2-gokyuzu", bolum:"sormak", no:2, ad:"Gökyüzüne Sormak", konu:"Bulut, Şimşek, Yağmur", resim:"2-gokyuzu.svg", hazirlaniyor:true},
+  {id:"3-yeryuzu", bolum:"sormak", no:3, ad:"Yeryüzüne Sormak", konu:"Toprak, Tohum, Bahar", resim:"3-yeryuzu.svg", hazirlaniyor:true},
+  {id:"4-deniz", bolum:"sormak", no:4, ad:"Denize Sormak", konu:"Dalga, Kabuk, Irmak", resim:"4-deniz.svg", hazirlaniyor:true},
+  {id:"5-dag", bolum:"sormak", no:5, ad:"Dağa Sormak", konu:"Kar, Kaynak, Taş", resim:"5-dag.svg", hazirlaniyor:true},
+  {id:"6-agac", bolum:"sormak", no:6, ad:"Ağaca Sormak", konu:"Çiçek, Meyve, Nar", resim:"6-agac.svg", hazirlaniyor:true},
+  {id:"7-hayvan", bolum:"sormak", no:7, ad:"Hayvana Sormak", konu:"Kuşlar, Böcekler, Hayvanlar", resim:"7-hayvan.svg", hazirlaniyor:true}
 ];
 {
   const kac = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -91,8 +103,9 @@ const DERSLER = [
     if (d.hazirlaniyor) return `<div class="kart bekliyor">${no}${resim}${yazi}</div>`;
     return `<a class="kart" href="${url}">${no}${resim}${yazi}</a>`;
   };
-  document.getElementById("dizi").innerHTML = DERSLER.filter(d => d.no).map(kart).join("");
-  document.getElementById("temsil").innerHTML = DERSLER.filter(d => !d.no).map(kart).join("");
+  document.getElementById("dizi").innerHTML = DERSLER.filter(d => d.no && !d.bolum).map(kart).join("");
+  document.getElementById("temsil").innerHTML = DERSLER.filter(d => !d.no && !d.bolum).map(kart).join("");
+  document.getElementById("sormak").innerHTML = DERSLER.filter(d => d.bolum === "sormak").map(kart).join("");
 }
 </script>
 </body>
