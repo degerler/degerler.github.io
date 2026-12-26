@@ -4,119 +4,267 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Manevi Değerler</title>
+<meta name="description" content="İlkokul için akıllı tahta değerler dersleri.">
 <link rel="icon" href="favicon.ico" sizes="48x48">
 <link rel="icon" href="simge.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <style>
-:root{color-scheme:light;--krem:#FDF6E9;--krem-koyu:#F3E6CE;--mavi-koyu:#1F6F94;--yesil:#5A9E4B;--yesil-koyu:#3D7733;--altin:#C49628;--toprak:#8A5A34;--metin:#3A2E20;--kart:#FFFDF7;--golge:0 4px 14px rgba(58,46,32,.18)}
+:root{color-scheme:light;--krem:#FDF6E9;--krem-koyu:#F3E6CE;--mavi-koyu:#1F6F94;--yesil-koyu:#3D7733;--altin:#C49628;--toprak:#8A5A34;--metin:#3A2E20;--kart:#FFFDF7;--ara:clamp(14px,1.6vw,24px)}
 *{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
 body{margin:0;background:var(--krem);color:var(--metin);font:17px/1.45 "Trebuchet MS","Segoe UI",Tahoma,Verdana,Arial,sans-serif;overflow-x:clip}
-header{display:flex;justify-content:center;padding:calc(64px + clamp(22px,3.4vw,44px)) 16px;background:url("resim/bant.svg") top center/auto 64px repeat-x,url("resim/bant-alt.svg") bottom center/auto 64px repeat-x,radial-gradient(ellipse at center,#FDF8EC 0%,#F6E8C9 70%,#EFDAB0 100%)}
-.baslik{text-align:center;max-width:760px}
-.simge{display:block;width:clamp(52px,5vw,72px);height:auto;margin:0 auto 10px}
-h1{margin:0;font-size:clamp(32px,4.4vw,52px);line-height:1.05;color:var(--mavi-koyu);text-wrap:balance}
-.alt{margin:10px 0 0;font-size:clamp(17px,1.8vw,22px);color:var(--toprak)}
-main{max-width:1500px;margin:0 auto;padding:clamp(12px,2vw,28px) max(4vw,16px) 96px}
-h2{font-size:clamp(22px,2.4vw,30px);color:var(--mavi-koyu);margin:24px 0 4px}
-.aciklama{margin:0 0 16px;color:var(--toprak)}
-.izgara{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(14px,1.6vw,24px)}
-@media(max-width:1000px){.izgara{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:560px){.izgara{grid-template-columns:minmax(0,1fr)}}
-.kart{position:relative;display:flex;flex-direction:column;background:var(--kart);border-radius:18px;box-shadow:var(--golge);overflow:hidden;color:inherit;text-decoration:none;transition:transform .2s ease,box-shadow .2s ease}
-a.kart:hover,a.kart:focus-visible{transform:translateY(-6px);box-shadow:0 0 0 3px var(--altin),0 16px 32px rgba(58,46,32,.28)}
-a.kart:focus-visible,#geribildirim:focus-visible{outline:4px solid var(--mavi-koyu);outline-offset:4px}
-.resimkap{position:relative;overflow:hidden}
-.kart img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:var(--krem-koyu);transition:transform .35s ease}
-a.kart:hover img,a.kart:focus-visible img{transform:scale(1.07)}
-.serit{position:absolute;left:0;right:0;bottom:0;padding:10px 0 9px;background:linear-gradient(to top,rgba(61,119,51,.97),rgba(61,119,51,.85));color:#fff;text-align:center;font-size:20px;font-weight:bold;letter-spacing:.5px;transform:translateY(101%);transition:transform .25s ease}
-a.kart:hover .serit,a.kart:focus-visible .serit{transform:translateY(0)}
-.yildiz{position:absolute;left:50%;top:50%;display:flex;flex-direction:column;align-items:center;gap:4px;opacity:0;transform:translate(-50%,-50%) scale(.7);transition:opacity .2s ease,transform .2s ease}
-.yildiz svg{width:76px;height:76px;filter:drop-shadow(0 4px 10px rgba(0,0,0,.4))}
-.yildiz span{padding:4px 16px;border-radius:999px;background:#fff;color:var(--yesil-koyu);font-weight:bold;font-size:17px;white-space:nowrap;box-shadow:0 3px 10px rgba(0,0,0,.3)}
-a.kart:hover .yildiz,a.kart:focus-visible .yildiz{opacity:1;transform:translate(-50%,-50%) scale(1)}
-.kitap{position:absolute;left:50%;top:50%;width:76px;height:76px;margin:-38px 0 0 -38px;border-radius:50%;background:var(--altin);border:3px solid #fff;box-shadow:0 4px 16px rgba(0,0,0,.35);display:flex;align-items:center;justify-content:center;opacity:0;transform:scale(.7);transition:opacity .2s ease,transform .2s ease}
-.kitap svg{width:48px;height:48px}
-a.kart:hover .kitap,a.kart:focus-visible .kitap{opacity:1;transform:scale(1)}
-.etiket{position:absolute;right:10px;bottom:10px;padding:4px 14px;border-radius:999px;background:var(--krem-koyu);border:2px dashed var(--toprak);color:var(--toprak);font-size:15px}
+a{color:inherit;text-decoration:none}
+a:focus-visible{outline:4px solid var(--mavi-koyu);outline-offset:4px}
+
+header{position:relative;overflow:hidden;padding:76px max(4vw,16px) 74px;background:url("resim/bant.svg") top center/auto 64px repeat-x,url("resim/bant-alt.svg") bottom center/auto 64px repeat-x,radial-gradient(ellipse at 30% 50%,#FFFBF0 0%,#F8EBCD 60%,#EFD9AC 100%)}
+.huzme{position:absolute;inset:64px 0;background:repeating-conic-gradient(from 0deg at 27% 50%,rgba(233,181,48,.16) 0 7deg,transparent 7deg 20deg);-webkit-mask:radial-gradient(circle at 27% 50%,#000 0,transparent 46%);mask:radial-gradient(circle at 27% 50%,#000 0,transparent 46%);animation:nefes 7s ease-in-out infinite alternate}
+.zerre{position:absolute;bottom:64px;width:7px;height:7px;border-radius:50%;background:#EDBE4A;opacity:0;animation:yuksel 9s linear infinite}
+.sahne{position:relative;z-index:1;max-width:1500px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:clamp(20px,4vw,70px)}
+.baslik{display:flex;align-items:center;gap:20px}
+.simge{flex:none;width:clamp(76px,8vw,116px);height:auto}
+.yaprak{transform-origin:32px 36px;animation:salin 4.5s ease-in-out infinite alternate}
+.yaprak.sag{transform-origin:32px 31px;animation-delay:-2s}
+h1{margin:0;font-size:clamp(34px,4.3vw,64px);line-height:1.04;color:var(--mavi-koyu);text-shadow:0 2px 0 #fff,0 6px 18px rgba(196,150,40,.35)}
+.alt{margin:8px 0 0;font-size:clamp(17px,1.6vw,23px);color:var(--toprak)}
+.kapilar{display:flex;gap:clamp(8px,1.2vw,20px)}
+.kapi{position:relative;display:block;width:clamp(118px,11vw,176px);text-align:center;animation:dogus .8s cubic-bezier(.2,.9,.3,1.25) both}
+.kapi:nth-child(2){animation-delay:.12s}.kapi:nth-child(3){animation-delay:.24s}.kapi:nth-child(4){animation-delay:.36s}
+.kapi svg{display:block;width:100%;height:auto;overflow:visible;filter:drop-shadow(0 6px 9px rgba(90,58,20,.34));transition:transform .3s ease}
+.kapi image{transform-origin:75px 95px;transition:transform .6s ease}
+.kapi .parilti{animation:suzul 8s ease-in-out infinite}
+.kapi:nth-child(2) .parilti{animation-delay:1s}.kapi:nth-child(3) .parilti{animation-delay:2s}.kapi:nth-child(4) .parilti{animation-delay:3s}
+.levha{position:relative;display:flex;align-items:center;justify-content:center;min-height:44px;margin:-26px -4px 0;padding:5px 16px;background:linear-gradient(#FBE7AE,#E2B450);clip-path:polygon(11px 0,calc(100% - 11px) 0,100% 50%,calc(100% - 11px) 100%,11px 100%,0 50%);color:#4A3312;font-size:clamp(15px,1.15vw,19px);font-weight:bold;line-height:1.1;transition:transform .3s ease}
+.kapi:active svg{transform:scale(.97)}
+
+.serit-ust{position:fixed;z-index:6;top:0;left:0;right:0;display:flex;justify-content:center;gap:clamp(6px,2.4vw,38px);padding:7px 10px 19px;background:url("resim/bant-alt.svg") bottom center/auto 13px repeat-x,#FFFAEE;box-shadow:0 5px 16px rgba(58,46,32,.24);transform:translateY(-110%);visibility:hidden;transition:transform .35s ease,visibility 0s .35s}
+.serit-ust.acik{transform:none;visibility:visible;transition:transform .35s ease}
+.madalyon{display:flex;align-items:center;gap:10px;min-height:52px;font-size:18px;font-weight:bold;color:var(--toprak)}
+.madalyon i{flex:none;width:50px;height:50px;border-radius:50%;border:3px solid var(--altin);background-size:cover;background-position:center;box-shadow:inset 0 0 0 2px #FFF6DC,0 2px 6px rgba(58,46,32,.3);transition:transform .3s ease,box-shadow .3s ease}
+.madalyon.burada{color:var(--mavi-koyu)}
+.madalyon.burada i{transform:scale(1.12);box-shadow:inset 0 0 0 2px #FFF6DC,0 0 0 4px rgba(237,190,74,.5),0 0 18px #EDBE4A}
+
+section{position:relative;scroll-margin-top:62px;padding:clamp(34px,4vw,58px) max(4vw,16px) clamp(46px,5vw,76px);overflow:hidden}
+.ic{position:relative;z-index:1;max-width:1400px;margin:0 auto}
+section::before{content:"";position:absolute;z-index:2;top:-1px;left:0;right:0;height:26px;background:var(--dilim) top center/52px 26px repeat-x}
+#ilkokul{background:radial-gradient(ellipse 70% 420px at 50% 0,#FFFDF6,transparent),var(--krem)}
+#ilkokul::before{display:none}
+#insan{--dilim:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 52 26'%3E%3Cpath d='M0 0H52C52 13 38 13 26 25C14 13 0 13 0 0Z' fill='%23FDF6E9'/%3E%3Cpath d='M0 0C0 13 14 13 26 25C38 13 52 13 52 0' fill='none' stroke='%23C49628' stroke-width='2'/%3E%3C/svg%3E");background:linear-gradient(#F9DFA0,#FCEFCF 70%,#F7E0AC)}
+#insan .fon{position:absolute;inset:0;background:repeating-conic-gradient(from 4deg at 50% -8%,rgba(255,255,255,.62) 0 5deg,transparent 5deg 13deg);-webkit-mask:linear-gradient(#000,transparent 88%);mask:linear-gradient(#000,transparent 88%);animation:nefes 6s ease-in-out infinite alternate}
+#kainat{--dilim:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 52 26'%3E%3Cpath d='M0 0H52C52 13 38 13 26 25C14 13 0 13 0 0Z' fill='%23F7E0AC'/%3E%3Cpath d='M0 0C0 13 14 13 26 25C38 13 52 13 52 0' fill='none' stroke='%23C49628' stroke-width='2'/%3E%3C/svg%3E");background:linear-gradient(#101B3B,#25346A 52%,#5A4579 84%,#8A5A7C)}
+#kainat .fon{position:absolute;inset:0;width:100%;height:100%}
+.ay{filter:drop-shadow(0 0 14px rgba(255,233,176,.75))}
+.goz{animation:goz 3.4s ease-in-out infinite alternate}
+#hikaye{--dilim:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 52 26'%3E%3Cpath d='M0 0H52C52 13 38 13 26 25C14 13 0 13 0 0Z' fill='%238A5A7C'/%3E%3Cpath d='M0 0C0 13 14 13 26 25C38 13 52 13 52 0' fill='none' stroke='%23E5BC5C' stroke-width='2'/%3E%3C/svg%3E");background:linear-gradient(#F6B66A,#FBD699 45%,#FDE9C4);padding-bottom:clamp(120px,13vw,190px)}
+#hikaye .fon{position:absolute;left:0;right:0;bottom:0;width:100%;height:clamp(110px,14vw,200px)}
+
+.bas{text-align:center;margin-bottom:clamp(18px,2vw,30px)}
+h2{display:inline-flex;align-items:center;gap:18px;margin:0;font-size:clamp(27px,3vw,44px);line-height:1.15;color:var(--mavi-koyu)}
+h2::before,h2::after{content:"";width:clamp(44px,9vw,150px);height:34px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 150 34'%3E%3Cpath d='M2 17C30 17 44 4 66 9S96 27 118 17' fill='none' stroke='%23C49628' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpath d='M44 11C50 -1 64 0 70 9C60 6 52 7 44 11ZM78 22C84 34 98 33 103 24C94 27 86 26 78 22Z' fill='%23D4AA55' stroke='%238F6424'/%3E%3Cg transform='translate(132 17)' fill='%23EBCB7A' stroke='%238F6424' stroke-width='1.2'%3E%3Cpath id='p' d='M0 0C5-5 5-11 0-15C-5-11-5-5 0 0Z'/%3E%3Cuse href='%23p' transform='rotate(60)'/%3E%3Cuse href='%23p' transform='rotate(120)'/%3E%3Cuse href='%23p' transform='rotate(180)'/%3E%3Cuse href='%23p' transform='rotate(240)'/%3E%3Cuse href='%23p' transform='rotate(300)'/%3E%3Ccircle r='4' fill='%238F6424'/%3E%3C/g%3E%3C/svg%3E") right center/150px 34px no-repeat}
+h2::after{transform:scaleX(-1)}
+.aciklama{margin:8px auto 0;max-width:900px;font-size:clamp(17px,1.35vw,22px);color:#7A4E2B}
+#kainat h2{color:#FCE9B4}
+#kainat .aciklama{color:#EDE4F4}
+#kainat a:focus-visible{outline-color:#fff}
+#hikaye h2,#insan h2{color:#6B3F12}
+#hikaye .aciklama,#insan .aciklama{color:#5E3C1C}
+
+.izgara{display:flex;flex-wrap:wrap;justify-content:center;gap:var(--ara)}
+.kart{position:relative;display:flex;flex-direction:column;width:calc((100% - 3*var(--ara))/4 - .1px);background:var(--kart);border-radius:20px;border:3px solid #E3C176;box-shadow:0 5px 16px rgba(58,46,32,.24);transition:transform .25s ease,box-shadow .25s ease,opacity .6s ease}
+.az .kart{width:calc((100% - 2*var(--ara))/3)}
+.kart.bekle{opacity:0;transform:translateY(46px) scale(.95)}
+.kart.geliyor{transition:transform .7s cubic-bezier(.2,.9,.3,1.15),opacity .6s ease}
+.resimkap{position:relative;overflow:hidden;border-radius:16px 16px 0 0}
+.kart img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:var(--krem-koyu);transition:transform .5s ease}
+.resimkap::after{content:"";position:absolute;top:-20%;bottom:-20%;left:-60%;width:38%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.62),transparent);transform:skewX(-18deg);opacity:0}
+.isaret{position:absolute;left:0;right:0;bottom:0;padding:26px 0 9px;background:linear-gradient(to top,rgba(34,74,28,.96) 45%,transparent);color:#fff;text-align:center;font-size:20px;font-weight:bold;opacity:0;transform:translateY(40%);transition:transform .25s ease,opacity .25s ease}
 .yazi{flex:1;display:flex;flex-direction:column;gap:4px;padding:12px 16px 16px}
-.ad{font-size:20px;font-weight:bold;line-height:1.2;color:var(--mavi-koyu);transition:color .2s ease}
-a.kart:hover .ad,a.kart:focus-visible .ad{color:var(--yesil-koyu)}
-.konu{font-size:15px;color:var(--toprak)}
-.no{position:absolute;z-index:1;top:10px;left:10px;width:40px;height:40px;border-radius:50%;background:var(--altin);color:#fff;display:flex;align-items:center;justify-content:center;font-size:19px;font-weight:bold;box-shadow:0 2px 6px rgba(0,0,0,.25)}
-#geribildirim{position:fixed;right:16px;bottom:16px;z-index:5;display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;background:var(--mavi-koyu);color:#fff;font-weight:bold;text-decoration:none;box-shadow:0 6px 18px rgba(0,0,0,.25)}
-@media (prefers-reduced-motion: reduce){*{transition:none !important}}
+.ad{margin:0;font-size:clamp(20px,1.4vw,26px);line-height:1.2;color:var(--mavi-koyu)}
+.konu{font-size:clamp(15px,1vw,19px);color:var(--toprak)}
+.no{position:absolute;z-index:1;top:-14px;left:-12px;width:56px;height:56px;display:flex;align-items:center;justify-content:center;color:#4A3312;font-size:20px;font-weight:bold;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-30 -30 60 60'%3E%3Cg fill='%23D9A93A' stroke='%238F6424' stroke-width='1.5'%3E%3Cpath id='y' d='M0-12C9-15 9-23 0-28C-9-23-9-15 0-12Z'/%3E%3Cuse href='%23y' transform='rotate(45)'/%3E%3Cuse href='%23y' transform='rotate(90)'/%3E%3Cuse href='%23y' transform='rotate(135)'/%3E%3Cuse href='%23y' transform='rotate(180)'/%3E%3Cuse href='%23y' transform='rotate(225)'/%3E%3Cuse href='%23y' transform='rotate(270)'/%3E%3Cuse href='%23y' transform='rotate(315)'/%3E%3C/g%3E%3Ccircle r='18.5' fill='%23FBE7AE' stroke='%238F6424' stroke-width='1.5'/%3E%3C/svg%3E") center/contain no-repeat;transition:transform .5s ease}
+a.kart:active{transform:scale(.98)}
+.etiket{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);padding:6px 18px;border-radius:999px;background:var(--krem-koyu);border:2px dashed var(--toprak);color:var(--toprak);font-weight:bold;white-space:nowrap}
+.bekliyor img{filter:grayscale(.6);opacity:.55}
+
+@media(hover:hover){
+  a.kart:hover{transform:translateY(-9px);box-shadow:0 0 0 3px #EDBE4A,0 20px 34px rgba(58,46,32,.38)}
+  a.kart:hover img{transform:scale(1.09)}
+  a.kart:hover .isaret{opacity:1;transform:none}
+  a.kart:hover .resimkap::after{animation:parla .8s ease}
+  a.kart:hover .no{transform:rotate(45deg) scale(1.08)}
+  a.kart:hover .no span{transform:rotate(-45deg)}
+  .kapi:hover svg{transform:translateY(-7px)}
+  .kapi:hover image{transform:scale(1.14)}
+  .kapi:hover .levha{transform:scale(1.06)}
+  .madalyon:hover i{transform:scale(1.12)}
+  .mektup:hover .kapak{transform:scaleY(-1)}
+  .mektup:hover .kagit{transform:translateY(-22px)}
+}
+.no span{transition:transform .5s ease}
+a.kart:focus-visible{transform:translateY(-9px)}
+a.kart:focus-visible .isaret{opacity:1;transform:none}
+
+footer{position:relative;display:flex;justify-content:center;height:64px;background:url("resim/bant.svg") top center/auto 64px repeat-x,#F8EBCD}
+.mektup{position:fixed;right:18px;bottom:14px;z-index:5;display:flex;flex-direction:column;align-items:center;font-size:16px;font-weight:bold;color:#fff;animation:dogus .8s cubic-bezier(.2,.9,.3,1.25) .6s both}
+.mektup span{position:relative;margin-top:-13px;padding:5px 18px;background:linear-gradient(#2E86AE,#1F6F94);clip-path:polygon(9px 0,calc(100% - 9px) 0,100% 50%,calc(100% - 9px) 100%,9px 100%,0 50%)}
+.mektup svg{width:92px;height:auto;overflow:visible;filter:drop-shadow(0 5px 9px rgba(58,46,32,.45))}
+.kapak{transform-origin:60px 26px;transition:transform .4s ease}
+.kagit{transition:transform .4s ease .1s}
+
+@keyframes nefes{from{opacity:.45}to{opacity:1}}
+@keyframes yuksel{0%{opacity:0;transform:translate(0,0)}15%{opacity:.75}80%{opacity:.5}100%{opacity:0;transform:translate(26px,-230px)}}
+@keyframes salin{from{transform:rotate(-4deg)}to{transform:rotate(5deg)}}
+@keyframes dogus{from{opacity:0;transform:translateY(60px) scale(.8)}to{opacity:1;transform:none}}
+@keyframes suzul{0%,62%{transform:translateX(-190px)}100%{transform:translateX(210px)}}
+@keyframes goz{from{opacity:.25}to{opacity:1}}
+@keyframes parla{0%{opacity:1;transform:translateX(0) skewX(-18deg)}100%{opacity:1;transform:translateX(480%) skewX(-18deg)}}
+
+@media(max-width:1050px){
+  .sahne{flex-direction:column;gap:16px}
+  .huzme{background:repeating-conic-gradient(from 0deg at 50% 24%,rgba(233,181,48,.16) 0 7deg,transparent 7deg 20deg);-webkit-mask:radial-gradient(circle at 50% 24%,#000 0,transparent 60%);mask:radial-gradient(circle at 50% 24%,#000 0,transparent 60%)}
+  .kart,.az .kart{width:calc((100% - var(--ara))/2 - .1px)}
+}
+@media(max-width:640px){
+  .baslik{gap:14px}
+  .simge{width:62px}
+  .kapilar{width:100%;gap:7px}
+  .kapi{flex:1;width:auto}
+  .levha{min-height:42px;margin:-16px -3px 0;padding:4px 7px;font-size:13px;clip-path:polygon(6px 0,calc(100% - 6px) 0,100% 50%,calc(100% - 6px) 100%,6px 100%,0 50%)}
+  .serit-ust{justify-content:space-around}
+  .madalyon{flex-direction:column;gap:3px;font-size:12px;line-height:1.1;text-align:center;flex:1}
+  .madalyon i{width:42px;height:42px}
+  h2{gap:10px}
+  section{scroll-margin-top:84px}
+  .izgara{gap:16px}
+  .kart,.az .kart{width:100%;flex-direction:row;align-items:center;border-radius:16px}
+  .resimkap{flex:none;width:136px;border-radius:13px 0 0 13px}
+  .kart img{aspect-ratio:4/3}
+  .isaret,.ay{display:none}
+  .mektup{right:8px;bottom:8px;font-size:12px}
+  .mektup svg{width:60px}
+  .mektup span{margin-top:-9px;padding:4px 12px}
+  .yazi{padding:8px 14px}
+  .ad{font-size:18px}
+  .no{width:44px;height:44px;top:-10px;left:-10px;font-size:16px}
+}
+@media(min-width:1180px){
+  .mektup{flex-direction:row;top:5px;bottom:auto;right:22px;z-index:7;font-size:16px;animation-name:none}
+  .mektup svg{position:relative;z-index:1;width:68px}
+  .mektup span{margin:12px 0 0 -12px;padding:6px 18px 6px 22px;clip-path:polygon(0 0,calc(100% - 9px) 0,100% 50%,calc(100% - 9px) 100%,0 100%)}
+  .mektup>*{transition:translate .3s ease}
+}
+@media(min-width:1180px) and (hover:hover){.mektup:hover>*{translate:0 14px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <clipPath id="kemer"><path d="M10 178V82C10 46 47 38 75 9C103 38 140 46 140 82V178Z"/></clipPath>
+  <linearGradient id="yaldiz" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F8DF96"/><stop offset=".5" stop-color="#C08F27"/><stop offset="1" stop-color="#EBC662"/></linearGradient>
+  <linearGradient id="isik"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".6"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+</defs></svg>
 <header>
-  <div class="baslik">
-    <img class="simge" src="simge.svg" alt="">
-    <h1>Manevi Değerler</h1>
-    <p class="alt">MEB – AHİ işbirliği</p>
+  <div class="huzme"></div>
+  <div id="zerreler" aria-hidden="true"></div>
+  <div class="sahne">
+    <div class="baslik">
+      <svg class="simge" viewBox="0 0 64 64" aria-hidden="true"><rect x="1.5" y="1.5" width="61" height="61" rx="12.5" fill="#FDF6E9" stroke="#C49628" stroke-width="3"/><path d="M12 53Q32 41 52 53Z" fill="#8A5A34"/><path d="M32 49Q32 40 32 32" stroke="#3D7733" stroke-width="3.5" stroke-linecap="round" fill="none"/><path class="yaprak" d="M32 36C23 36 17 30 15 22C24 21 31 26 32 36Z" fill="#5A9E4B"/><path class="yaprak sag" d="M32 31C39 30 46 24 49 15C40 14 33 21 32 31Z" fill="#6DB35C"/></svg>
+      <div><h1>Manevi Değerler</h1><p class="alt">MEB – AHİ işbirliği</p></div>
+    </div>
+    <nav class="kapilar" id="kapilar" aria-label="Bölümler"></nav>
   </div>
 </header>
+<nav class="serit-ust" id="serit" aria-label="Bölümler"></nav>
 <main>
-  <section>
-    <h2>İlkokul Dersleri</h2>
-    <p class="aciklama">Bir yudum sudan yıldızlı göğe, her gün önümüzden geçen nimetleri yeniden görmeyi öğreten dersler.</p>
-    <div class="izgara" id="dizi"></div>
-  </section>
-  <section>
-    <h2>Hikâyeli Dersler</h2>
-    <p class="aciklama">İki yolcu, bir hediye, bir antika, bir fener: her hikâye büyük bir hakikati çocuğun anlayacağı bir misalle açar.</p>
-    <div class="izgara" id="temsil"></div>
-  </section>
-  <section>
-    <h2>Kâinattan Sormak</h2>
-    <p class="aciklama">Bir yolcu uzaya, gökyüzüne, denize, dağa sorar; her biri ona “Bana bak” der.</p>
-    <div class="izgara" id="sormak"></div>
-  </section>
+  <section id="ilkokul"><div class="ic">
+    <div class="bas"><h2>İlkokul Dersleri</h2><p class="aciklama">Bir yudum sudan yıldızlı göğe, her gün önümüzden geçen nimetleri yeniden görmeyi öğreten dersler.</p></div>
+    <div class="izgara"></div>
+  </div></section>
+  <section id="insan"><div class="fon"></div><div class="ic">
+    <div class="bas"><h2>İnsan</h2><p class="aciklama">Ben neyim, niçin geldim? Bir antika, bir fener: her misalde insan kendini biraz daha tanır.</p></div>
+    <div class="izgara"></div>
+  </div></section>
+  <section id="kainat"><svg class="fon" id="gok" aria-hidden="true"></svg><div class="ic">
+    <div class="bas"><h2>Kâinattan Sormak</h2><p class="aciklama">Bir yolcu uzaya, gökyüzüne, denize, dağa sorar; her biri ona “Bana bak” der.</p></div>
+    <div class="izgara"></div>
+  </div></section>
+  <section id="hikaye"><svg class="fon" viewBox="0 0 1400 200" preserveAspectRatio="none" aria-hidden="true"><path d="M0 92C180 30 330 40 520 88S860 130 1040 66S1300 38 1400 74V200H0Z" fill="#EFB870"/><path d="M0 138C140 96 300 84 470 124S790 168 980 118S1270 84 1400 128V200H0Z" fill="#DF9A52"/><path d="M0 176C220 128 420 150 640 172S1060 176 1400 150V200H0Z" fill="#C67F3F"/></svg><div class="ic">
+    <div class="bas"><h2>Hikâyeli Dersler</h2><p class="aciklama">İki yolcu, bir hediye: her hikâye büyük bir hakikati çocuğun anlayacağı bir misalle açar.</p></div>
+    <div class="izgara"></div>
+  </div></section>
 </main>
-<a id="geribildirim" href="https://forms.gle/k33VZTtD6bof1jLc8" target="_blank" rel="noopener">Geri bildirim</a>
+<footer></footer>
+<a class="mektup" id="geribildirim" href="https://forms.gle/k33VZTtD6bof1jLc8" target="_blank" rel="noopener"><svg viewBox="0 0 120 88" aria-hidden="true"><path d="M8 26H112V82Q112 86 108 86H12Q8 86 8 82Z" fill="#D9A93A"/><g class="kagit"><rect x="18" y="18" width="84" height="56" rx="3" fill="#FFFDF7" stroke="#C49628"/><path d="M30 32H90M30 42H84M30 52H70" stroke="#C9AE7C" stroke-width="3" stroke-linecap="round"/></g><path d="M8 28L52 60Q60 65 68 60L112 28V82Q112 86 108 86H12Q8 86 8 82Z" fill="#F6DFA6" stroke="#B8862F" stroke-width="2" stroke-linejoin="round"/><path class="kapak" d="M8 26H112L66 58Q60 62 54 58Z" fill="#FBECC4" stroke="#B8862F" stroke-width="2" stroke-linejoin="round"/><circle cx="60" cy="60" r="12" fill="#3D7733" stroke="#2C5A25" stroke-width="1.5"/><path d="M60 67V58M60 61C55 61 52 58 51 54C56 54 60 56 60 61ZM60 59C64 59 67 56 68 52C63 52 60 54 60 59Z" fill="#CFE8C4" stroke="#CFE8C4"/></svg><span>Geri bildirim</span></a>
 <script>
 const DERSLER = [
-  {id:"altin", no:1, ad:"Su mu, Altın mı?", konu:"Bedava Sandığımız Hazineler"},
-  {id:"yagmur", no:2, ad:"Yağsın mı, Dursun mu?", konu:"Gökten İnen Su"},
-  {id:"hava", no:3, ad:"Bir Hava, Bin İş", konu:"Rüzgâr, Nefes, Ses, Çiçek"},
-  {id:"lokma", no:4, ad:"Bir Lokmada Neler Var?", konu:"Farkına Varmadığımız Nimetler"},
-  {id:"fabrikalar", no:5, ad:"İçimdeki Fabrikalar", konu:"Akciğer, Kalp, Karaciğer, Böbrek"},
-  {id:"duyular", no:6, ad:"Dinle, Kokla, Dokun", konu:"Duyularım"},
-  {id:"goz", no:7, ad:"Gözümü Kim Siler?", konu:"Ben Bilmeden Yapılanlar"},
-  {id:"meyve", no:8, ad:"En Güzel Meyve", konu:"Sofra, Davet, Hediye, Lezzet"},
-  {id:"hayvanlar", no:9, ad:"Bize Hizmet Edenler", konu:"Hizmetimizdeki Hayvanlar"},
-  {id:"yardimlasma", no:10, ad:"Mücadele mi, Yardımlaşma mı?", konu:"Solucan, Kartal, Balık, Yılan, Kavak"},
-  {id:"saray", no:11, ad:"Kâinat Bir Saraydır", konu:"Lamba, Tavan, Döşeme, Sakin"},
-  {id:"saadet-imanda", ad:"Saadet İmandadır", konu:"İki Yolcu ve İki Kardeş"},
-  {id:"her-hayrin-basi", ad:"Her Hayrın Başı", konu:"Tükenmez Kuvvet, Bitmez Bereket"},
-  {id:"insanin-kiymeti", ad:"İnsanın Kıymeti", konu:"Antika Bir Sanat Eseri"},
-  {id:"imanin-nuru", ad:"İman Bir Nurdur", konu:"Cep Feneri ve Büyük Lamba"},
-  {id:"uzay", bolum:"sormak", no:1, ad:"Uzay", konu:"Yıldızlar, Gezegenler, Güneş"},
-  {id:"gokyuzu", bolum:"sormak", no:2, ad:"Gökyüzü", konu:"Bulut, Şimşek, Yağmur"},
-  {id:"yeryuzu", bolum:"sormak", no:3, ad:"Yeryüzü", konu:"Toprak, Tohum, Bahar"},
-  {id:"deniz", bolum:"sormak", no:4, ad:"Deniz", konu:"Dalga, Kabuk, Irmak"},
-  {id:"dag", bolum:"sormak", no:5, ad:"Dağ", konu:"Kar, Kaynak, Taş"},
-  {id:"agac", bolum:"sormak", no:6, ad:"Ağaç", konu:"Çiçek, Meyve, Nar"},
-  {id:"hayvan", bolum:"sormak", no:7, ad:"Hayvan", konu:"Kuşlar, Böcekler, Hayvanlar"}
+  {id:"altin", bolum:"ilkokul", no:1, ad:"Su mu, Altın mı?", konu:"Bedava Sandığımız Hazineler"},
+  {id:"yagmur", bolum:"ilkokul", no:2, ad:"Yağsın mı, Dursun mu?", konu:"Gökten İnen Su"},
+  {id:"hava", bolum:"ilkokul", no:3, ad:"Bir Hava, Bin İş", konu:"Rüzgâr, Nefes, Ses, Çiçek"},
+  {id:"lokma", bolum:"ilkokul", no:4, ad:"Bir Lokmada Neler Var?", konu:"Farkına Varmadığımız Nimetler"},
+  {id:"fabrikalar", bolum:"ilkokul", no:5, ad:"İçimdeki Fabrikalar", konu:"Akciğer, Kalp, Karaciğer, Böbrek"},
+  {id:"duyular", bolum:"ilkokul", no:6, ad:"Dinle, Kokla, Dokun", konu:"Duyularım"},
+  {id:"goz", bolum:"ilkokul", no:7, ad:"Gözümü Kim Siler?", konu:"Ben Bilmeden Yapılanlar"},
+  {id:"meyve", bolum:"ilkokul", no:8, ad:"En Güzel Meyve", konu:"Sofra, Davet, Hediye, Lezzet"},
+  {id:"hayvanlar", bolum:"ilkokul", no:9, ad:"Bize Hizmet Edenler", konu:"Hizmetimizdeki Hayvanlar"},
+  {id:"yardimlasma", bolum:"ilkokul", no:10, ad:"Mücadele mi, Yardımlaşma mı?", konu:"Solucan, Kartal, Balık, Yılan, Kavak"},
+  {id:"saray", bolum:"ilkokul", no:11, ad:"Kâinat Bir Saraydır", konu:"Lamba, Tavan, Döşeme, Sakin"},
+  {id:"insanin-kiymeti", bolum:"insan", no:1, ad:"İnsanın Kıymeti", konu:"Antika Bir Sanat Eseri"},
+  {id:"imanin-nuru", bolum:"insan", no:2, ad:"İman Bir Nurdur", konu:"Cep Feneri ve Büyük Lamba"},
+  {id:"uzay", bolum:"kainat", no:1, ad:"Uzay", konu:"Yıldızlar, Gezegenler, Güneş"},
+  {id:"gokyuzu", bolum:"kainat", no:2, ad:"Gökyüzü", konu:"Bulut, Şimşek, Yağmur"},
+  {id:"yeryuzu", bolum:"kainat", no:3, ad:"Yeryüzü", konu:"Toprak, Tohum, Bahar"},
+  {id:"deniz", bolum:"kainat", no:4, ad:"Deniz", konu:"Dalga, Kabuk, Irmak"},
+  {id:"dag", bolum:"kainat", no:5, ad:"Dağ", konu:"Kar, Kaynak, Taş"},
+  {id:"agac", bolum:"kainat", no:6, ad:"Ağaç", konu:"Çiçek, Meyve, Nar"},
+  {id:"hayvan", bolum:"kainat", no:7, ad:"Hayvan", konu:"Kuşlar, Böcekler, Hayvanlar"},
+  {id:"saadet-imanda", bolum:"hikaye", ad:"Saadet İmandadır", konu:"İki Yolcu ve İki Kardeş"},
+  {id:"her-hayrin-basi", bolum:"hikaye", ad:"Her Hayrın Başı", konu:"Tükenmez Kuvvet, Bitmez Bereket"}
+];
+const BOLUMLER = [
+  {id:"ilkokul", ad:"İlkokul", resim:"hava.jpg", x:-172, isaret:"Derse Gir"},
+  {id:"insan", ad:"İnsan", resim:"imanin-nuru.jpg", isaret:"Kendini Tanı"},
+  {id:"kainat", ad:"Kâinattan Sormak", resim:"uzay.jpg", isaret:"Keşfe Çık"},
+  {id:"hikaye", ad:"Hikâyeler", resim:"saadet-imanda.jpg", isaret:"Hikâyeyi Aç"}
 ];
 {
   const kac = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-  const isaret = d => d.bolum === "sormak"
-    ? `<span class="yildiz" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M24 3.5l6.2 12.9 14.1 1.9-10.3 9.8 2.6 14L24 35.3l-12.6 6.8 2.6-14L3.7 18.3l14.1-1.9z" fill="#E9B530" stroke="#fff" stroke-width="2.6" stroke-linejoin="round"/></svg><span>Keşfe Çık</span></span>`
-    : d.no
-    ? `<span class="serit" aria-hidden="true">Derse Gir</span>`
-    : `<span class="kitap" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M24 13c-5-4-12-4.5-19-2.5v27c7-2 14-1.5 19 2.5 5-4 12-4.5 19-2.5v-27c-7-2-14-1.5-19 2.5z" fill="#fff"/><path d="M24 13v27" stroke="#C49628" stroke-width="2.5"/><path d="M10 17c4-1 7-.6 10 1M10 23c4-1 7-.6 10 1M10 29c4-1 7-.6 10 1M28 18c3-1.6 6-2 10-1M28 24c3-1.6 6-2 10-1M28 30c3-1.6 6-2 10-1" stroke="#E3C77A" stroke-width="1.8" fill="none" stroke-linecap="round"/></svg></span>`;
-  const kart = d => {
-    const url = "dersler/" + encodeURIComponent(d.id);
-    const resim = `<div class="resimkap"><img src="resim/${encodeURIComponent(d.resim || d.id + ".jpg")}" alt="" loading="lazy">`
-      + (d.hazirlaniyor ? `<span class="etiket">Hazırlanıyor</span>` : isaret(d)) + `</div>`;
-    const no = d.no ? `<span class="no">${kac(d.no)}</span>` : "";
-    const yazi = `<div class="yazi"><div class="ad">${kac(d.ad)}</div><div class="konu">${kac(d.konu)}</div></div>`;
-    if (d.hazirlaniyor) return `<div class="kart bekliyor">${no}${resim}${yazi}</div>`;
-    return `<a class="kart" href="${url}">${no}${resim}${yazi}</a>`;
-  };
-  document.getElementById("dizi").innerHTML = DERSLER.filter(d => d.no && !d.bolum).map(kart).join("");
-  document.getElementById("temsil").innerHTML = DERSLER.filter(d => !d.no && !d.bolum).map(kart).join("");
-  document.getElementById("sormak").innerHTML = DERSLER.filter(d => d.bolum === "sormak").map(kart).join("");
+  const bul = s => document.querySelector(s);
+  bul("#kapilar").innerHTML = BOLUMLER.map(b => `<a class="kapi" href="#${b.id}"><svg viewBox="0 0 150 184" aria-hidden="true"><g clip-path="url(#kemer)"><image href="resim/${b.resim}" x="${b.x ?? -92}" y="0" width="334" height="188" preserveAspectRatio="xMidYMid slice"/><rect class="parilti" x="0" y="0" width="60" height="184" fill="url(#isik)" transform="translate(-190)"/></g><path d="M10 178V82C10 46 47 38 75 9C103 38 140 46 140 82V178Z" fill="none" stroke="url(#yaldiz)" stroke-width="9" stroke-linejoin="round"/><path d="M17 178V84C17 53 50 45 75 20C100 45 133 53 133 84V178" fill="none" stroke="#FFF3CF" stroke-width="1.6"/><circle cx="75" cy="6" r="5.5" fill="url(#yaldiz)" stroke="#8F6424"/></svg><span class="levha">${kac(b.ad)}</span></a>`).join("");
+  bul("#serit").innerHTML = BOLUMLER.map(b => `<a class="madalyon" href="#${b.id}"><i style="background-image:url(resim/${b.resim});background-position:${((b.x ?? -92) / -1.84).toFixed(0)}% 50%"></i><span>${kac(b.ad)}</span></a>`).join("");
+  for (const b of BOLUMLER) {
+    const dersler = DERSLER.filter(d => d.bolum === b.id), izgara = bul(`#${b.id} .izgara`);
+    izgara.classList.toggle("az", dersler.length < 4);
+    izgara.innerHTML = dersler.map(d => {
+      const ic = (d.no ? `<span class="no"><span>${kac(d.no)}</span></span>` : "")
+        + `<div class="resimkap"><img src="resim/${encodeURIComponent(d.resim || d.id + ".jpg")}" alt="" loading="lazy">`
+        + (d.hazirlaniyor ? `<span class="etiket">Hazırlanıyor</span>` : `<span class="isaret" aria-hidden="true">${kac(b.isaret)}</span>`)
+        + `</div><div class="yazi"><h3 class="ad">${kac(d.ad)}</h3><div class="konu">${kac(d.konu)}</div></div>`;
+      return d.hazirlaniyor ? `<div class="kart bekliyor">${ic}</div>` : `<a class="kart" href="${"dersler/" + encodeURIComponent(d.id)}">${ic}</a>`;
+    }).join("");
+  }
+  let t = 7;
+  const zar = () => (t = t * 16807 % 2147483647) / 2147483647;
+  bul("#zerreler").innerHTML = Array.from({length:16}, () => `<span class="zerre" style="left:${(zar()*98).toFixed(1)}%;animation-delay:${(-zar()*9).toFixed(1)}s;animation-duration:${(7+zar()*6).toFixed(1)}s;scale:${(.5+zar()*.8).toFixed(2)}"></span>`).join("");
+  bul("#gok").innerHTML = Array.from({length:130}, (_, i) => `<circle cx="${(zar()*100).toFixed(1)}%" cy="${(zar()*86).toFixed(1)}%" r="${(.7+zar()*zar()*2.4).toFixed(1)}" fill="${zar()>.7?"#FFE3A0":"#fff"}" opacity="${(.4+zar()*.6).toFixed(2)}"${i%7?"":` class="goz" style="animation-delay:-${(zar()*4).toFixed(1)}s"`}/>`).join("")
+    + `<svg class="ay" x="91%" y="46" width="70" height="70" viewBox="0 0 70 70" overflow="visible"><path d="M46 6A31 31 0 1 0 64 47A25 25 0 1 1 46 6Z" fill="#FCE7AE"/></svg>`;
+  if (location.protocol === "file:") bul("#geribildirim").style.display = "none";
+
+  if ("IntersectionObserver" in window) {
+    new IntersectionObserver(([g]) => bul("#serit").classList.toggle("acik", !g.isIntersecting)).observe(bul("header"));
+    const yer = new IntersectionObserver(l => l.forEach(g => {
+      if (g.isIntersecting) document.querySelectorAll(".madalyon").forEach(m => m.classList.toggle("burada", m.getAttribute("href") === "#" + g.target.id));
+    }), {rootMargin:"-30% 0px -60% 0px"});
+    document.querySelectorAll("section").forEach(s => yer.observe(s));
+    if (!matchMedia("(prefers-reduced-motion:reduce)").matches) {
+      const gel = new IntersectionObserver(l => l.filter(g => g.isIntersecting).forEach((g, i) => {
+        gel.unobserve(g.target);
+        g.target.style.transitionDelay = i * 70 + "ms";
+        g.target.classList.replace("bekle", "geliyor");
+        setTimeout(() => { g.target.classList.remove("geliyor"); g.target.style.transitionDelay = ""; }, 900 + i * 70);
+      }), {rootMargin:"0px 0px 60px 0px"});
+      document.querySelectorAll(".kart").forEach(k => { k.classList.add("bekle"); gel.observe(k); });
+      setTimeout(() => document.querySelectorAll(".bekle").forEach(k => { if (k.getBoundingClientRect().top < innerHeight) k.classList.remove("bekle"); }), 2500);
+    }
+  }
 }
 </script>
 </body>
