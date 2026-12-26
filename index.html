@@ -61,12 +61,9 @@ section::before{content:"";position:absolute;z-index:2;top:-1px;left:0;right:0;h
 h2{display:inline-flex;align-items:center;gap:18px;margin:0;font-size:clamp(27px,3vw,44px);line-height:1.15;color:var(--mavi-koyu)}
 h2::before,h2::after{content:"";width:clamp(44px,9vw,150px);height:34px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 150 34'%3E%3Cpath d='M2 17C30 17 44 4 66 9S96 27 118 17' fill='none' stroke='%23C49628' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpath d='M44 11C50 -1 64 0 70 9C60 6 52 7 44 11ZM78 22C84 34 98 33 103 24C94 27 86 26 78 22Z' fill='%23D4AA55' stroke='%238F6424'/%3E%3Cg transform='translate(132 17)' fill='%23EBCB7A' stroke='%238F6424' stroke-width='1.2'%3E%3Cpath id='p' d='M0 0C5-5 5-11 0-15C-5-11-5-5 0 0Z'/%3E%3Cuse href='%23p' transform='rotate(60)'/%3E%3Cuse href='%23p' transform='rotate(120)'/%3E%3Cuse href='%23p' transform='rotate(180)'/%3E%3Cuse href='%23p' transform='rotate(240)'/%3E%3Cuse href='%23p' transform='rotate(300)'/%3E%3Ccircle r='4' fill='%238F6424'/%3E%3C/g%3E%3C/svg%3E") right center/150px 34px no-repeat}
 h2::after{transform:scaleX(-1)}
-.aciklama{margin:8px auto 0;max-width:900px;font-size:clamp(17px,1.35vw,22px);color:#7A4E2B}
 #kainat h2{color:#FCE9B4}
-#kainat .aciklama{color:#EDE4F4}
 #kainat a:focus-visible{outline-color:#fff}
 #hikaye h2,#insan h2{color:#6B3F12}
-#hikaye .aciklama,#insan .aciklama{color:#5E3C1C}
 
 .izgara{display:flex;flex-wrap:wrap;justify-content:center;gap:var(--ara)}
 .kart{position:relative;display:flex;flex-direction:column;width:calc((100% - 3*var(--ara))/4 - .1px);background:var(--kart);border-radius:20px;border:3px solid #E3C176;box-shadow:0 5px 16px rgba(58,46,32,.24);transition:transform .25s ease,box-shadow .25s ease,opacity .6s ease}
@@ -79,7 +76,6 @@ h2::after{transform:scaleX(-1)}
 .isaret{position:absolute;left:0;right:0;bottom:0;padding:26px 0 9px;background:linear-gradient(to top,rgba(34,74,28,.96) 45%,transparent);color:#fff;text-align:center;font-size:20px;font-weight:bold;opacity:0;transform:translateY(40%);transition:transform .25s ease,opacity .25s ease}
 .yazi{flex:1;display:flex;flex-direction:column;gap:4px;padding:12px 16px 16px}
 .ad{margin:0;font-size:clamp(20px,1.4vw,26px);line-height:1.2;color:var(--mavi-koyu)}
-.konu{font-size:clamp(15px,1vw,19px);color:var(--toprak)}
 .no{position:absolute;z-index:1;top:-14px;left:-12px;width:56px;height:56px;display:flex;align-items:center;justify-content:center;color:#4A3312;font-size:20px;font-weight:bold;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-30 -30 60 60'%3E%3Cg fill='%23D9A93A' stroke='%238F6424' stroke-width='1.5'%3E%3Cpath id='y' d='M0-12C9-15 9-23 0-28C-9-23-9-15 0-12Z'/%3E%3Cuse href='%23y' transform='rotate(45)'/%3E%3Cuse href='%23y' transform='rotate(90)'/%3E%3Cuse href='%23y' transform='rotate(135)'/%3E%3Cuse href='%23y' transform='rotate(180)'/%3E%3Cuse href='%23y' transform='rotate(225)'/%3E%3Cuse href='%23y' transform='rotate(270)'/%3E%3Cuse href='%23y' transform='rotate(315)'/%3E%3C/g%3E%3Ccircle r='18.5' fill='%23FBE7AE' stroke='%238F6424' stroke-width='1.5'/%3E%3C/svg%3E") center/contain no-repeat;transition:transform .5s ease}
 a.kart:active{transform:scale(.98)}
 .etiket{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);padding:6px 18px;border-radius:999px;background:var(--krem-koyu);border:2px dashed var(--toprak);color:var(--toprak);font-weight:bold;white-space:nowrap}
@@ -176,19 +172,19 @@ footer{position:relative;display:flex;justify-content:center;height:64px;backgro
 <nav class="serit-ust" id="serit" aria-label="Bölümler"></nav>
 <main>
   <section id="ilkokul"><div class="ic">
-    <div class="bas"><h2>İlkokul Dersleri</h2><p class="aciklama">Bir yudum sudan yıldızlı göğe, her gün önümüzden geçen nimetleri yeniden görmeyi öğreten dersler.</p></div>
+    <div class="bas"><h2>İlkokul Dersleri</h2></div>
     <div class="izgara"></div>
   </div></section>
   <section id="insan"><div class="fon"></div><div class="ic">
-    <div class="bas"><h2>İnsan</h2><p class="aciklama">Ben neyim, niçin geldim? Bir antika, bir fener: her misalde insan kendini biraz daha tanır.</p></div>
+    <div class="bas"><h2>İnsan</h2></div>
     <div class="izgara"></div>
   </div></section>
   <section id="kainat"><svg class="fon" id="gok" aria-hidden="true"></svg><div class="ic">
-    <div class="bas"><h2>Kâinattan Sormak</h2><p class="aciklama">Bir yolcu uzaya, gökyüzüne, denize, dağa sorar; her biri ona “Bana bak” der.</p></div>
+    <div class="bas"><h2>Kâinattan Sormak</h2></div>
     <div class="izgara"></div>
   </div></section>
   <section id="hikaye"><svg class="fon" viewBox="0 0 1400 200" preserveAspectRatio="none" aria-hidden="true"><path d="M0 92C180 30 330 40 520 88S860 130 1040 66S1300 38 1400 74V200H0Z" fill="#EFB870"/><path d="M0 138C140 96 300 84 470 124S790 168 980 118S1270 84 1400 128V200H0Z" fill="#DF9A52"/><path d="M0 176C220 128 420 150 640 172S1060 176 1400 150V200H0Z" fill="#C67F3F"/></svg><div class="ic">
-    <div class="bas"><h2>Hikâyeli Dersler</h2><p class="aciklama">İki yolcu, bir hediye: her hikâye büyük bir hakikati çocuğun anlayacağı bir misalle açar.</p></div>
+    <div class="bas"><h2>Hikâyeli Dersler</h2></div>
     <div class="izgara"></div>
   </div></section>
 </main>
@@ -196,28 +192,28 @@ footer{position:relative;display:flex;justify-content:center;height:64px;backgro
 <a class="mektup" id="geribildirim" href="https://forms.gle/k33VZTtD6bof1jLc8" target="_blank" rel="noopener"><svg viewBox="0 0 120 88" aria-hidden="true"><path d="M8 26H112V82Q112 86 108 86H12Q8 86 8 82Z" fill="#D9A93A"/><g class="kagit"><rect x="18" y="18" width="84" height="56" rx="3" fill="#FFFDF7" stroke="#C49628"/><path d="M30 32H90M30 42H84M30 52H70" stroke="#C9AE7C" stroke-width="3" stroke-linecap="round"/></g><path d="M8 28L52 60Q60 65 68 60L112 28V82Q112 86 108 86H12Q8 86 8 82Z" fill="#F6DFA6" stroke="#B8862F" stroke-width="2" stroke-linejoin="round"/><path class="kapak" d="M8 26H112L66 58Q60 62 54 58Z" fill="#FBECC4" stroke="#B8862F" stroke-width="2" stroke-linejoin="round"/><circle cx="60" cy="60" r="12" fill="#3D7733" stroke="#2C5A25" stroke-width="1.5"/><path d="M60 67V58M60 61C55 61 52 58 51 54C56 54 60 56 60 61ZM60 59C64 59 67 56 68 52C63 52 60 54 60 59Z" fill="#CFE8C4" stroke="#CFE8C4"/></svg><span>Geri bildirim</span></a>
 <script>
 const DERSLER = [
-  {id:"altin", bolum:"ilkokul", no:1, ad:"Su mu, Altın mı?", konu:"Bedava Sandığımız Hazineler"},
-  {id:"yagmur", bolum:"ilkokul", no:2, ad:"Yağsın mı, Dursun mu?", konu:"Gökten İnen Su"},
-  {id:"hava", bolum:"ilkokul", no:3, ad:"Bir Hava, Bin İş", konu:"Rüzgâr, Nefes, Ses, Çiçek"},
-  {id:"lokma", bolum:"ilkokul", no:4, ad:"Bir Lokmada Neler Var?", konu:"Farkına Varmadığımız Nimetler"},
-  {id:"fabrikalar", bolum:"ilkokul", no:5, ad:"İçimdeki Fabrikalar", konu:"Akciğer, Kalp, Karaciğer, Böbrek"},
-  {id:"duyular", bolum:"ilkokul", no:6, ad:"Dinle, Kokla, Dokun", konu:"Duyularım"},
-  {id:"goz", bolum:"ilkokul", no:7, ad:"Gözümü Kim Siler?", konu:"Ben Bilmeden Yapılanlar"},
-  {id:"meyve", bolum:"ilkokul", no:8, ad:"En Güzel Meyve", konu:"Sofra, Davet, Hediye, Lezzet"},
-  {id:"hayvanlar", bolum:"ilkokul", no:9, ad:"Bize Hizmet Edenler", konu:"Hizmetimizdeki Hayvanlar"},
-  {id:"yardimlasma", bolum:"ilkokul", no:10, ad:"Mücadele mi, Yardımlaşma mı?", konu:"Solucan, Kartal, Balık, Yılan, Kavak"},
-  {id:"saray", bolum:"ilkokul", no:11, ad:"Kâinat Bir Saraydır", konu:"Lamba, Tavan, Döşeme, Sakin"},
-  {id:"insanin-kiymeti", bolum:"insan", no:1, ad:"İnsanın Kıymeti", konu:"Antika Bir Sanat Eseri"},
-  {id:"imanin-nuru", bolum:"insan", no:2, ad:"İman Bir Nurdur", konu:"Cep Feneri ve Büyük Lamba"},
-  {id:"uzay", bolum:"kainat", no:1, ad:"Uzay", konu:"Yıldızlar, Gezegenler, Güneş"},
-  {id:"gokyuzu", bolum:"kainat", no:2, ad:"Gökyüzü", konu:"Bulut, Şimşek, Yağmur"},
-  {id:"yeryuzu", bolum:"kainat", no:3, ad:"Yeryüzü", konu:"Toprak, Tohum, Bahar"},
-  {id:"deniz", bolum:"kainat", no:4, ad:"Deniz", konu:"Dalga, Kabuk, Irmak"},
-  {id:"dag", bolum:"kainat", no:5, ad:"Dağ", konu:"Kar, Kaynak, Taş"},
-  {id:"agac", bolum:"kainat", no:6, ad:"Ağaç", konu:"Çiçek, Meyve, Nar"},
-  {id:"hayvan", bolum:"kainat", no:7, ad:"Hayvan", konu:"Kuşlar, Böcekler, Hayvanlar"},
-  {id:"saadet-imanda", bolum:"hikaye", ad:"Saadet İmandadır", konu:"İki Yolcu ve İki Kardeş"},
-  {id:"her-hayrin-basi", bolum:"hikaye", ad:"Her Hayrın Başı", konu:"Tükenmez Kuvvet, Bitmez Bereket"}
+  {id:"altin", bolum:"ilkokul", no:1, ad:"Su mu, Altın mı?"},
+  {id:"yagmur", bolum:"ilkokul", no:2, ad:"Yağsın mı, Dursun mu?"},
+  {id:"hava", bolum:"ilkokul", no:3, ad:"Bir Hava, Bin İş"},
+  {id:"lokma", bolum:"ilkokul", no:4, ad:"Bir Lokmada Neler Var?"},
+  {id:"fabrikalar", bolum:"ilkokul", no:5, ad:"İçimdeki Fabrikalar"},
+  {id:"duyular", bolum:"ilkokul", no:6, ad:"Dinle, Kokla, Dokun"},
+  {id:"goz", bolum:"ilkokul", no:7, ad:"Gözümü Kim Siler?"},
+  {id:"meyve", bolum:"ilkokul", no:8, ad:"En Güzel Meyve"},
+  {id:"hayvanlar", bolum:"ilkokul", no:9, ad:"Bize Hizmet Edenler"},
+  {id:"yardimlasma", bolum:"ilkokul", no:10, ad:"Mücadele mi, Yardımlaşma mı?"},
+  {id:"saray", bolum:"ilkokul", no:11, ad:"Kâinat Bir Saraydır"},
+  {id:"insanin-kiymeti", bolum:"insan", no:1, ad:"İnsanın Kıymeti"},
+  {id:"imanin-nuru", bolum:"insan", no:2, ad:"İman Bir Nurdur"},
+  {id:"uzay", bolum:"kainat", no:1, ad:"Uzay"},
+  {id:"gokyuzu", bolum:"kainat", no:2, ad:"Gökyüzü"},
+  {id:"yeryuzu", bolum:"kainat", no:3, ad:"Yeryüzü"},
+  {id:"deniz", bolum:"kainat", no:4, ad:"Deniz"},
+  {id:"dag", bolum:"kainat", no:5, ad:"Dağ"},
+  {id:"agac", bolum:"kainat", no:6, ad:"Ağaç"},
+  {id:"hayvan", bolum:"kainat", no:7, ad:"Hayvan"},
+  {id:"saadet-imanda", bolum:"hikaye", ad:"Saadet İmandadır"},
+  {id:"her-hayrin-basi", bolum:"hikaye", ad:"Her Hayrın Başı"}
 ];
 const BOLUMLER = [
   {id:"ilkokul", ad:"İlkokul", resim:"hava.jpg", x:-172, isaret:"Derse Gir"},
@@ -237,7 +233,7 @@ const BOLUMLER = [
       const ic = (d.no ? `<span class="no"><span>${kac(d.no)}</span></span>` : "")
         + `<div class="resimkap"><img src="resim/${encodeURIComponent(d.resim || d.id + ".jpg")}" alt="" loading="lazy">`
         + (d.hazirlaniyor ? `<span class="etiket">Hazırlanıyor</span>` : `<span class="isaret" aria-hidden="true">${kac(b.isaret)}</span>`)
-        + `</div><div class="yazi"><h3 class="ad">${kac(d.ad)}</h3><div class="konu">${kac(d.konu)}</div></div>`;
+        + `</div><div class="yazi"><h3 class="ad">${kac(d.ad)}</h3></div>`;
       return d.hazirlaniyor ? `<div class="kart bekliyor">${ic}</div>` : `<a class="kart" href="${"dersler/" + encodeURIComponent(d.id)}">${ic}</a>`;
     }).join("");
   }
