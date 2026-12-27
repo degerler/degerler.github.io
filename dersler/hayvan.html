@@ -205,29 +205,6 @@ h2{font-size:calc(2.5*var(--u));margin:0;text-align:center;color:var(--mavi-koyu
 
 /* ---- Ekrana özel ---- */
 #s0{padding:0}
-#menubg{position:absolute;inset:0;background:
-  radial-gradient(circle at 82% 16%,#FFF3C4 0 3vw,rgba(246,196,69,.45) 3.6vw,transparent 6.5vw),
-  radial-gradient(circle at 13% 30%,#F49AB9 0 .9vw,transparent 1vw),
-  radial-gradient(circle at 14.8% 30%,#F49AB9 0 .9vw,transparent 1vw),
-  radial-gradient(circle at 24% 18%,#7CC4EC 0 .8vw,transparent .9vw),
-  radial-gradient(circle at 25.6% 18%,#7CC4EC 0 .8vw,transparent .9vw),
-  radial-gradient(circle at 88% 44%,#F6C445 0 .9vw,transparent 1vw),
-  radial-gradient(circle at 89.8% 44%,#F6C445 0 .9vw,transparent 1vw),
-  radial-gradient(circle at 21.6% 74%,#333 0 .25vw,transparent .3vw),
-  radial-gradient(circle at 21% 75%,#F6C445 0 1.4vw,transparent 1.5vw),
-  radial-gradient(circle at 18% 80%,#F6C445 0 2.3vw,transparent 2.4vw),
-  radial-gradient(circle at 81.6% 79%,#333 0 .22vw,transparent .27vw),
-  radial-gradient(circle at 81% 80%,#F6C445 0 1.2vw,transparent 1.3vw),
-  radial-gradient(circle at 78.5% 84%,#F6C445 0 2vw,transparent 2.1vw),
-  radial-gradient(ellipse 60vw 22vw at 18% 100%,#6FAE58 0 98%,transparent 100%),
-  radial-gradient(ellipse 70vw 26vw at 86% 106%,#5A9E4B 0 98%,transparent 100%),
-  linear-gradient(#9FD4F4,#D8F0FA)}
-#menucard{position:relative;text-align:center;background:rgba(253,246,233,.95);border-radius:calc(2.4*var(--u));
-  padding:calc(3.2*var(--u)) calc(5*var(--u));box-shadow:0 10px 30px rgba(0,0,0,.28);max-width:76%}
-#menucard h1{font-size:calc(4*var(--u));color:var(--mavi-koyu)}
-#menucard .simge{display:block;width:calc(7*var(--u));height:calc(7*var(--u));margin:0 auto calc(1.4*var(--u))}
-#menucard .sub{font-size:calc(2.1*var(--u));color:var(--toprak);margin:calc(.8*var(--u)) 0 calc(2.2*var(--u));font-style:italic}
-#menucard .info{font-size:calc(1.35*var(--u));color:var(--toprak);opacity:.85;margin-top:calc(2*var(--u))}
 
 .yan .keyq{font-size:calc(2.2*var(--u))}
 #stage .card.reveal.open{border:calc(.3*var(--u)) solid var(--altin);background:linear-gradient(#FFF8E2,#FCE9B4);box-shadow:0 0 calc(1.4*var(--u)) rgba(196,150,40,.4);font-weight:bold}
@@ -265,6 +242,19 @@ h2{font-size:calc(2.5*var(--u));margin:0;text-align:center;color:var(--mavi-koyu
 #ipucu span.on{cursor:pointer}
 .kopru{font-size:calc(1.7*var(--u))}
 .yan .kopru{font-size:calc(1.55*var(--u));white-space:nowrap;padding:calc(.8*var(--u)) calc(1.6*var(--u))}
+.acilisresim{position:absolute;top:0;left:0;width:100%;height:calc(100% - 11.7*var(--u));object-fit:cover}
+.acilisserit{position:absolute;left:0;right:0;bottom:0;height:calc(11.8*var(--u));display:flex;align-items:center;justify-content:space-between;gap:calc(2*var(--u));
+  padding:calc(.95*var(--u)) calc(11.6*var(--u)) 0;background:linear-gradient(#FBF3DF,#F6E6C2);border-bottom:calc(.35*var(--u)) solid #C08F27}
+.acilisserit::before{content:"";position:absolute;left:0;right:0;top:0;height:calc(.95*var(--u));background:linear-gradient(#C08F27 0 42%,#FFF6DC 42% 78%,#C99A45 78% 100%);
+  box-shadow:0 calc(-.3*var(--u)) calc(1.2*var(--u)) rgba(58,46,32,.3)}
+.acilisserit i{position:absolute;bottom:0;left:0;width:calc(10.4*var(--u));height:calc(10.4*var(--u));background:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 240 240%22%3E%3Cg transform=%22translate(0,240)%22%3E%3Ccircle r=%22236%22 fill=%22%23C08F27%22/%3E%3Ccircle r=%22230%22 fill=%22%23F3E0B0%22/%3E%3Ccircle r=%22214%22 fill=%22none%22 stroke=%22%23C99A45%22 stroke-width=%222%22/%3E%3Cg fill=%22%23DDB45C%22 stroke=%22%238F6424%22 stroke-width=%222.5%22%3E%3Cpath d=%22M0,-112 C24,-138 24,-172 0,-200 C-24,-172 -24,-138 0,-112Z%22 transform=%22rotate(0)%22/%3E%3Cpath d=%22M0,-112 C24,-138 24,-172 0,-200 C-24,-172 -24,-138 0,-112Z%22 transform=%22rotate(22.5)%22/%3E%3Cpath d=%22M0,-112 C24,-138 24,-172 0,-200 C-24,-172 -24,-138 0,-112Z%22 transform=%22rotate(45)%22/%3E%3Cpath d=%22M0,-112 C24,-138 24,-172 0,-200 C-24,-172 -24,-138 0,-112Z%22 transform=%22rotate(67.5)%22/%3E%3Cpath d=%22M0,-112 C24,-138 24,-172 0,-200 C-24,-172 -24,-138 0,-112Z%22 transform=%22rotate(90)%22/%3E%3C/g%3E%3Cg stroke=%22%238F6424%22 stroke-width=%222%22 stroke-linecap=%22round%22%3E%3Cpath d=%22M0,-126 V-178%22 transform=%22rotate(0)%22/%3E%3Cpath d=%22M0,-126 V-178%22 transform=%22rotate(22.5)%22/%3E%3Cpath d=%22M0,-126 V-178%22 transform=%22rotate(45)%22/%3E%3Cpath d=%22M0,-126 V-178%22 transform=%22rotate(67.5)%22/%3E%3Cpath d=%22M0,-126 V-178%22 transform=%22rotate(90)%22/%3E%3C/g%3E%3Cg fill=%22%235A9E4B%22 stroke=%22%233D7733%22 stroke-width=%221.5%22%3E%3Cpath d=%22M0,-160 C9,-172 9,-188 0,-202 C-9,-188 -9,-172 0,-160Z%22 transform=%22rotate(11.25)%22/%3E%3Cpath d=%22M0,-160 C9,-172 9,-188 0,-202 C-9,-188 -9,-172 0,-160Z%22 transform=%22rotate(33.75)%22/%3E%3Cpath d=%22M0,-160 C9,-172 9,-188 0,-202 C-9,-188 -9,-172 0,-160Z%22 transform=%22rotate(56.25)%22/%3E%3Cpath d=%22M0,-160 C9,-172 9,-188 0,-202 C-9,-188 -9,-172 0,-160Z%22 transform=%22rotate(78.75)%22/%3E%3C/g%3E%3Ccircle r=%22104%22 fill=%22%23C08F27%22/%3E%3Ccircle r=%2299%22 fill=%22%23FBF1D6%22/%3E%3Cg fill=%22%23D4AA55%22 stroke=%22%238F6424%22 stroke-width=%221.3%22%3E%3Cpath d=%22M0,0 C14,-12 16,-34 0,-48 C-16,-34 -14,-12 0,0Z%22 transform=%22rotate(0) scale(1.85)%22/%3E%3Cpath d=%22M0,0 C14,-12 16,-34 0,-48 C-16,-34 -14,-12 0,0Z%22 transform=%22rotate(45) scale(1.85)%22/%3E%3Cpath d=%22M0,0 C14,-12 16,-34 0,-48 C-16,-34 -14,-12 0,0Z%22 transform=%22rotate(90) scale(1.85)%22/%3E%3Cpath d=%22M0,0 C14,-12 16,-34 0,-48 C-16,-34 -14,-12 0,0Z%22 transform=%22rotate(135) scale(1.85)%22/%3E%3Cpath d=%22M0,0 C14,-12 16,-34 0,-48 C-16,-34 -14,-12 0,0Z%22 transform=%22rotate(180) scale(1.85)%22/%3E%3Cpath d=%22M0,0 C14,-12 16,-34 0,-48 C-16,-34 -14,-12 0,0Z%22 transform=%22rotate(225) scale(1.85)%22/%3E%3Cpath d=%22M0,0 C14,-12 16,-34 0,-48 C-16,-34 -14,-12 0,0Z%22 transform=%22rotate(270) scale(1.85)%22/%3E%3Cpath d=%22M0,0 C14,-12 16,-34 0,-48 C-16,-34 -14,-12 0,0Z%22 transform=%22rotate(315) scale(1.85)%22/%3E%3C/g%3E%3Cg fill=%22%23F0D48A%22 stroke=%22%238F6424%22 stroke-width=%221.6%22%3E%3Cpath d=%22M0,0 C14,-12 16,-34 0,-48 C-16,-34 -14,-12 0,0Z%22 transform=%22rotate(22.5) scale(1.15)%22/%3E%3Cpath d=%22M0,0 C14,-12 16,-34 0,-48 C-16,-34 -14,-12 0,0Z%22 transform=%22rotate(67.5) scale(1.15)%22/%3E%3Cpath d=%22M0,0 C14,-12 16,-34 0,-48 C-16,-34 -14,-12 0,0Z%22 transform=%22rotate(112.5) scale(1.15)%22/%3E%3Cpath d=%22M0,0 C14,-12 16,-34 0,-48 C-16,-34 -14,-12 0,0Z%22 transform=%22rotate(157.5) scale(1.15)%22/%3E%3Cpath d=%22M0,0 C14,-12 16,-34 0,-48 C-16,-34 -14,-12 0,0Z%22 transform=%22rotate(202.5) scale(1.15)%22/%3E%3Cpath d=%22M0,0 C14,-12 16,-34 0,-48 C-16,-34 -14,-12 0,0Z%22 transform=%22rotate(247.5) scale(1.15)%22/%3E%3Cpath d=%22M0,0 C14,-12 16,-34 0,-48 C-16,-34 -14,-12 0,0Z%22 transform=%22rotate(292.5) scale(1.15)%22/%3E%3Cpath d=%22M0,0 C14,-12 16,-34 0,-48 C-16,-34 -14,-12 0,0Z%22 transform=%22rotate(337.5) scale(1.15)%22/%3E%3C/g%3E%3Ccircle r=%2217%22 fill=%22%238F6424%22/%3E%3Ccircle r=%228%22 fill=%22%23F2D88E%22/%3E%3C/g%3E%3C/svg%3E") 0 0/100% 100%}
+.acilisserit i+i{left:auto;right:0;transform:scaleX(-1)}
+.acilisserit h1{margin:0;font-size:calc(3.8*var(--u));line-height:1.12;color:var(--mavi-koyu);text-align:left;text-wrap:balance}
+.acilisserit h1.uzun{font-size:calc(3.3*var(--u))}
+.acilisserit .ar{font-size:calc(3*var(--u));line-height:1.35;text-align:left}
+.acilisserit .acilisdugme{flex:none;display:flex;align-items:center;gap:calc(1*var(--u))}
+.acilisserit .btn{white-space:nowrap;min-height:calc(5*var(--u));padding:0 calc(2.1*var(--u))}
+.acilisserit .btn:not(.primary){font-size:calc(1.6*var(--u));border-color:#D9B765;padding:0 calc(1.5*var(--u))}
 </style>
 </head>
 <body>
@@ -273,24 +263,14 @@ h2{font-size:calc(2.5*var(--u));margin:0;text-align:center;color:var(--mavi-koyu
 
   <!-- ================= EKRAN 0 — ANA MENÜ ================= -->
   <section class="screen active" id="s0">
-    <div id="menubg"></div>
-    <div id="menucard">
-      <svg class="simge" viewBox="0 0 64 64" aria-hidden="true">
-        <ellipse cx="30" cy="42" rx="20" ry="16" fill="#F6C445" stroke="#C9971F" stroke-width="2.5"/>
-        <circle cx="40" cy="22" r="12" fill="#F6C445" stroke="#C9971F" stroke-width="2.5"/>
-        <path d="M51 20 L60 23 L51 27 Z" fill="#E8742C" stroke="#B9771C" stroke-width="1.5" stroke-linejoin="round"/>
-        <circle cx="43" cy="19" r="2.4" fill="#333"/>
-        <path d="M16 40 Q26 30 36 42" fill="none" stroke="#C9971F" stroke-width="2.5" stroke-linecap="round"/>
-        <path d="M26 57 L24 62 M34 57 L36 62" stroke="#E8742C" stroke-width="2.5" stroke-linecap="round"/>
-      </svg>
+    <img class="acilisresim" data-img="hayvan01" style="object-position:50% 35%" alt="">
+    <div class="acilisserit"><i></i><i></i>
       <h1>Hayvan</h1>
-      <div class="sub">Sofra, Alet, Yumurta, Ordu</div>
-      <div class="row">
+      <div class="acilisdugme">
         <button class="btn big primary" onclick="goto(1)">Derse Başla</button>
         <button class="btn big" onclick="toggleFullscreen()">Tam Ekran</button>
         <a class="btn big" href="../" style="color:inherit;text-decoration:none">Tüm Dersler</a>
       </div>
-      <div class="info">İlkokul</div>
     </div>
   </section>
 
