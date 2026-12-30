@@ -248,6 +248,11 @@ h2{font-size:calc(2.5*var(--u));margin:0;text-align:center;color:var(--mavi-koyu
 .acilisserit .acilisdugme{flex:none;display:flex;align-items:center;gap:calc(1*var(--u))}
 .acilisserit .btn{white-space:nowrap;min-height:calc(5*var(--u));padding:0 calc(2.1*var(--u))}
 .acilisserit .btn:not(.primary){font-size:calc(1.6*var(--u));border-color:#D9B765;padding:0 calc(1.5*var(--u))}
+:where(.card.acilir){position:relative}
+#stage .card.acilir{padding-bottom:calc(4*var(--u))}
+#stage .card.acilir:not(.open){border:calc(.3*var(--u)) dashed var(--altin);box-shadow:0 0 0 calc(.6*var(--u)) rgba(196,150,40,.22)}
+#stage .card.acilir:not(.open)::after{content:"\1F446  Dokun";position:absolute;left:50%;transform:translateX(-50%);bottom:calc(.7*var(--u));white-space:nowrap;
+  padding:calc(.1*var(--u)) calc(.9*var(--u));border-radius:calc(2*var(--u));background:#FFF1C9;color:#7A560C;font-size:calc(1.5*var(--u));font-weight:bold;line-height:1.5}
 </style>
 </head>
 <body>
