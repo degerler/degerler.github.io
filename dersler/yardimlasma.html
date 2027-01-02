@@ -220,7 +220,15 @@ h2{font-size:calc(2.5*var(--u));margin:0;text-align:center;color:var(--mavi-koyu
 
 .secenek{display:flex;gap:calc(1.2*var(--u));justify-content:center;flex-wrap:wrap}
 .secenek .btn{font-size:calc(1.8*var(--u));min-height:calc(5*var(--u))}
-#s1soru{max-width:calc(70*var(--u));font-size:calc(1.7*var(--u))}
+#s1 .taraf{font:inherit;color:inherit;border:calc(.3*var(--u)) solid transparent;cursor:pointer}
+#s1 .taraf.open{border-color:var(--yesil);cursor:default}
+#s1 .taraf .soru{display:flex;align-items:center;justify-content:center;min-height:calc(3*var(--u));font-size:calc(1.7*var(--u));line-height:1.25;white-space:nowrap}
+#s1 .taraf .soru::before{content:"\1F446  Dokun";padding:calc(.3*var(--u)) calc(1.4*var(--u));border-radius:calc(2*var(--u));background:var(--krem-koyu);font-size:calc(1.3*var(--u));font-weight:bold}
+#s1 .taraf .soru span{display:none}
+#s1 .taraf.open .soru::before{display:none}
+#s1 .taraf.open .soru span{display:inline}
+#s1 .oyda .taraf{min-height:0}
+#s1 .oyda .taraf .ikon{font-size:calc(3.4*var(--u))}
 #s1 .iki{display:flex;gap:calc(4*var(--u));justify-content:center}
 #s1 .taraf{width:calc(30*var(--u));min-height:calc(15*var(--u));display:flex;flex-direction:column;align-items:center;justify-content:center;gap:calc(.6*var(--u))}
 #s1 .taraf .ikon{font-size:calc(5*var(--u));line-height:1}
@@ -297,14 +305,11 @@ h2{font-size:calc(2.5*var(--u));margin:0;text-align:center;color:var(--mavi-koyu
       <div class="row">
         <button class="btn kelime" onclick="kelime('Kâinat','Yerler, gökler ve içindeki her şey.')">Kâinat nedir?</button>
         <button class="btn kelime" onclick="kelime('Mücadele','Birbiriyle kavga etmek, çekişmek.')">Mücadele nedir?</button>
-        <button class="btn big primary" onclick="s1Grup()">İki gruba ayrılalım</button>
       </div>
     </div>
-    <div class="hidden" id="s1b" style="text-align:center;display:flex;flex-direction:column;align-items:center;gap:calc(1*var(--u))">      <div class="iki">
-        <button class="card taraf" onclick="s1Taraf(this,0)"><span class="ikon">⚔️</span><span class="ad">Mücadele grubu</span></button>
-        <button class="card taraf" onclick="s1Taraf(this,1)"><span class="ikon">🤝</span><span class="ad">Yardımlaşma grubu</span></button>
-      </div>
-      <div class="card note hidden" id="s1soru"></div>
+    <div class="iki" id="s1v">
+      <button class="card taraf" onclick="s1Ac(this)"><span class="ikon">⚔️</span><span class="ad">Mücadele</span><span class="soru"><span>Hangi hayvan hangisini yer?</span></span></button>
+      <button class="card taraf" onclick="s1Ac(this)"><span class="ikon">🤝</span><span class="ad">Yardımlaşma</span><span class="soru"><span>Hangi canlı hangisine yardım eder?</span></span></button>
     </div>
     <div class="hidden" id="s1c" style="text-align:center;max-width:86%;display:flex;flex-direction:column;align-items:center;gap:calc(1*var(--u))">
       <div class="keyq">Sen ne dersin: Kâinatta mücadele mi var, yardımlaşma mı?</div>
@@ -857,16 +862,8 @@ function gizli(el, id, k, yildiz){
   devam(()=>show(id));
 }
 
-let s1Say={};
-const S1G=['<b>Mücadele grubu:</b> Hangi hayvan hangisini yer?','<b>Yardımlaşma grubu:</b> Hangi canlı hangisine yardım eder?'];
-function s1Grup(){ hide('#s1a'); show('#s1b'); beep('ok'); }
-function s1Taraf(btn, i){
-  btn.classList.add('open'); btn.style.borderColor='var(--yesil)'; beep('ok');
-  $('#s1soru').innerHTML=S1G[i]; show('#s1soru');
-  s1Say[i]=true;
-  if(s1Say[0] && s1Say[1]) devam(s1Oyla);
-}
-function s1Oyla(){ hide('#s1b'); show('#s1c'); beep('ok'); }
+function s1Ac(el){ ac(el, '#s1v .taraf', s1Oyla); }
+function s1Oyla(){ hide('#s1a'); $('#s1v').classList.add('oyda'); show('#s1c'); beep('ok'); }
 let S1='';
 function s1Sec(btn){
   $$('#s1sec .btn').forEach(b=>b.classList.remove('right'));

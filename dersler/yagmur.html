@@ -219,11 +219,18 @@ h2{font-size:calc(2.5*var(--u));margin:0;text-align:center;color:var(--mavi-koyu
 #s0{padding:0}
 
 #s1 .vitrin{display:flex;gap:calc(5*var(--u));justify-content:center;align-items:stretch}
-#s1 .mal{background:var(--krem);border-radius:calc(1.6*var(--u));padding:calc(1*var(--u)) calc(2.6*var(--u));text-align:center;box-shadow:0 4px 14px rgba(0,0,0,.12);display:flex;flex-direction:column;align-items:center;gap:calc(.5*var(--u))}
-#s1 .mal img{width:calc(19*var(--u));height:calc(19*var(--u));display:block;border-radius:calc(1*var(--u));object-fit:cover;background:var(--krem-koyu)}
+#s1 .mal{width:calc(32*var(--u));background:var(--krem);border-radius:calc(1.6*var(--u));padding:calc(1*var(--u)) calc(2.6*var(--u));text-align:center;box-shadow:0 4px 14px rgba(0,0,0,.12);display:flex;flex-direction:column;align-items:center;gap:calc(.5*var(--u))}
+#s1 .mal img{width:100%;height:calc(18*var(--u));display:block;border-radius:calc(1*var(--u));object-fit:cover;background:var(--krem-koyu)}
 #s1 .secenek{display:flex;gap:calc(1.2*var(--u));justify-content:center;flex-wrap:wrap}
 #s1 .secenek .btn{font-size:calc(1.8*var(--u));min-height:calc(5*var(--u))}
-#s1soru{max-width:calc(70*var(--u));font-size:calc(1.7*var(--u))}
+#s1 .taraf{font:inherit;color:inherit;border:calc(.3*var(--u)) solid transparent;cursor:pointer}
+#s1 .taraf.open{border-color:var(--yesil);cursor:default}
+#s1 .taraf .soru{display:flex;align-items:center;justify-content:center;min-height:calc(3*var(--u));font-size:calc(1.7*var(--u));line-height:1.25;white-space:nowrap}
+#s1 .taraf .soru::before{content:"\1F446  Dokun";padding:calc(.3*var(--u)) calc(1.4*var(--u));border-radius:calc(2*var(--u));background:var(--krem-koyu);font-size:calc(1.3*var(--u));font-weight:bold}
+#s1 .taraf .soru span{display:none}
+#s1 .taraf.open .soru::before{display:none}
+#s1 .taraf.open .soru span{display:inline}
+#s1 .oyda .mal img{height:calc(9*var(--u));object-position:50% 15%}
 .yan .keyq{font-size:calc(2.2*var(--u))}
 #stage .card.reveal.open{border:calc(.3*var(--u)) solid var(--altin);background:linear-gradient(#FFF8E2,#FCE9B4);box-shadow:0 0 calc(1.4*var(--u)) rgba(196,150,40,.4);font-weight:bold}
 #s2 .card,#s3 .card,#s4 .card{font-size:calc(1.45*var(--u))}
@@ -285,27 +292,22 @@ h2{font-size:calc(2.5*var(--u));margin:0;text-align:center;color:var(--mavi-koyu
   <section class="screen" id="s1">
     <h2>Yağması mı, Durması mı?</h2>
     <div class="vitrin" id="s1v">
-      <div class="mal">
+      <button class="mal taraf" onclick="s1Ac(this)">
         <img data-img="G06" alt="Yağmur yağan yeşil tarla">
         <div class="ad">Yağmur yağıyor</div>
-      </div>
-      <div class="mal">
+        <div class="soru"><span>Yağmur yağınca neler oluyor?</span></div>
+      </button>
+      <button class="mal taraf" onclick="s1Ac(this)">
         <img data-img="G07" alt="Yağmur durmuş, gökkuşağı çıkmış yeşil tarla">
         <div class="ad">Yağmur durdu</div>
-      </div>
+        <div class="soru"><span>Yağmur durunca neler yapabiliyoruz?</span></div>
+      </button>
     </div>
     <div id="s1a" style="text-align:center">
       <div class="keyq">Yağmurun yağması mı mucize, durması mı?</div>
       <div class="row" style="margin-top:calc(1*var(--u))">
         <button class="btn kelime" onclick="kelime('Mucize','İnsanın yapamadığı, üzerine düşününce insanı şaşırtan iş.')">Mucize nedir?</button>
-        <button class="btn big primary" onclick="s1Grup()">İki gruba ayrılalım</button>
       </div>
-    </div>
-    <div class="hidden" id="s1b" style="text-align:center;display:flex;flex-direction:column;align-items:center;gap:calc(.8*var(--u))">      <div class="row">
-        <button class="btn big" onclick="s1Taraf(this,0)">Yağması grubu</button>
-        <button class="btn big" onclick="s1Taraf(this,1)">Durması grubu</button>
-      </div>
-      <div class="card note hidden" id="s1soru"></div>
     </div>
     <div class="hidden" id="s1c" style="text-align:center;max-width:86%;display:flex;flex-direction:column;align-items:center;gap:calc(1*var(--u))">
       <div class="keyq">Sen ne dersin: Yağması mı mucize, durması mı?</div>
@@ -748,16 +750,8 @@ function gizli(el, id, k, yildiz){
   devam(()=>show(id));
 }
 
-let s1Say={};
-const S1G=['<b>Yağması grubu:</b> Yağmur yağınca neler oluyor?','<b>Durması grubu:</b> Yağmur durunca neler yapabiliyoruz?'];
-function s1Grup(){ hide('#s1a'); show('#s1b'); beep('ok'); }
-function s1Taraf(btn, i){
-  btn.classList.add('right'); beep('ok');
-  $('#s1soru').innerHTML=S1G[i]; show('#s1soru');
-  s1Say[i]=true;
-  if(s1Say[0] && s1Say[1]) devam(s1Oyla);
-}
-function s1Oyla(){ hide('#s1b'); hide('#s1v'); show('#s1c'); beep('ok'); }
+function s1Ac(el){ ac(el, '#s1v .taraf', s1Oyla); }
+function s1Oyla(){ hide('#s1a'); $('#s1v').classList.add('oyda'); show('#s1c'); beep('ok'); }
 let S1='';
 function s1Sec(btn){
   $$('#s1 .secenek .btn').forEach(b=>b.classList.remove('right'));
